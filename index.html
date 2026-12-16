@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tableau de bord indépendant de veille stratégique sur Norauto et son environnement.">
+  <meta name="theme-color" content="#092b52">
+  <title>Veille stratégique — Norauto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="topbar">
+    <a class="brand" href="#accueil" aria-label="Norauto veille, accueil">
+      <span class="brand-mark" aria-hidden="true">N</span>
+      <span>VEILLE<span class="brand-accent"> / </span>NORAUTO</span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav id="primary-nav" aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a>
+      <a href="#informations" data-category-link="technologique">Technologique</a>
+      <a href="#informations" data-category-link="concurrentielle">Concurrentielle</a>
+      <a href="#informations" data-category-link="e-reputation">E-réputation</a>
+      <a href="#informations" data-category-link="commerciale">Commerciale</a>
+      <a href="#analyse">Analyse stratégique</a>
+      <a href="#methodologie">Fiabilité</a>
+      <a href="#sources">Sources</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="accueil">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> OBSERVATOIRE STRATÉGIQUE · FRANCE</p>
+        <h1>Voir venir.<br><span>Décider mieux.</span></h1>
+        <p class="hero-intro">Les signaux qui comptent pour Norauto, son marché et ses clients — collectés, contextualisés et évalués avec méthode.</p>
+        <div class="hero-actions">
+          <a class="button button-yellow" href="#informations">Explorer la veille <span aria-hidden="true">↘</span></a>
+          <button class="button button-outline" id="refresh-button" type="button"><span aria-hidden="true">↻</span> Actualiser</button>
+        </div>
+        <p class="refresh-meta" id="last-refresh">Chargement des données…</p>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="signal signal-one">Mobilité</div><div class="signal signal-two">Clients</div>
+        <div class="signal signal-three">Marché</div>
+        <div class="hero-center"><span>N</span><small>INTELLIGENCE<br>STRATÉGIQUE</small></div>
+        <div class="visual-caption">ANTICIPER · COMPRENDRE · AGIR</div>
+      </div>
+      <div class="hero-bottom">
+        <span>UN OUTIL INDÉPENDANT À VOCATION PÉDAGOGIQUE</span>
+        <span>DONNÉES SOURCÉES · ANALYSE TRANSPARENTE</span>
+      </div>
+    </section>
+
+    <section class="section dashboard-section" aria-labelledby="dashboard-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">EN UN COUP D’ŒIL</p><h2 id="dashboard-title">Le tableau de bord</h2></div>
+        <span class="section-note">Indicateurs calculés sur les informations collectées</span>
+      </div>
+      <div class="stat-grid">
+        <article class="stat-card stat-primary"><span class="stat-label">Informations collectées</span><strong id="stat-total">—</strong><span id="stat-verified" class="stat-foot">dont — vérifiées</span></article>
+        <article class="stat-card"><span class="stat-label">Score moyen</span><strong id="stat-average">—<small>/10</small></strong><span class="stat-foot">sur les informations évaluées</span></article>
+        <article class="stat-card"><span class="stat-label">Sources fiables</span><strong id="stat-reliable">—</strong><span class="stat-foot">score de 8/10 ou plus</span></article>
+        <article class="stat-card"><span class="stat-label">Flux accessibles</span><strong id="stat-feeds">—</strong><span class="stat-foot">dernière vérification des flux</span></article>
+      </div>
+      <div class="chart-grid">
+        <article class="panel chart-panel"><div class="panel-heading"><div><p class="eyebrow">RÉPARTITION</p><h3>Les quatre veilles</h3></div></div><div class="chart-wrap"><canvas id="category-chart" aria-label="Répartition par catégorie" role="img"></canvas><p class="chart-fallback" hidden>Graphique indisponible.</p></div></article>
+        <article class="panel chart-panel"><div class="panel-heading"><div><p class="eyebrow">QUALITÉ DES SIGNAUX</p><h3>Niveaux de fiabilité</h3></div></div><div class="chart-wrap"><canvas id="reliability-chart" aria-label="Répartition par score de fiabilité" role="img"></canvas><p class="chart-fallback" hidden>Graphique indisponible.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section intelligence-section" id="analyse">
+      <div class="section-heading">
+        <div><p class="eyebrow">DU SIGNAL À LA DÉCISION</p><h2>Analyse stratégique</h2></div>
+        <span class="section-note">Synthèse automatique des informations vérifiées uniquement</span>
+      </div>
+      <div class="insight-grid">
+        <article class="insight-card opportunity"><div class="insight-icon" aria-hidden="true">↗</div><div><p class="eyebrow">À SAISIR</p><h3>Opportunités</h3><ul id="opportunities-list"><li>En attente d’informations vérifiées.</li></ul></div></article>
+        <article class="insight-card threat"><div class="insight-icon" aria-hidden="true">↘</div><div><p class="eyebrow">À ANTICIPER</p><h3>Menaces</h3><ul id="threats-list"><li>En attente d’informations vérifiées.</li></ul></div></article>
+      </div>
+      <article class="panel weekly-panel"><div><p class="eyebrow">POINT HEBDOMADAIRE</p><h3>Synthèse de la semaine</h3><p class="weekly-meta" id="weekly-meta">La synthèse n’inclut que des informations évaluées et vérifiées.</p></div><div id="weekly-summary" class="weekly-summary">Aucun signal vérifié cette semaine. Les éléments en attente de validation ne sont pas interprétés.</div></article>
+    </section>
+
+    <section class="section feed-section" id="informations">
+      <div class="section-heading">
+        <div><p class="eyebrow">LE RADAR</p><h2>Informations collectées</h2></div>
+        <button class="button button-dark" id="export-button" type="button">Exporter en CSV <span aria-hidden="true">↓</span></button>
+      </div>
+      <div class="filters panel">
+        <label class="search-control"><span>Recherche</span><input id="search-input" type="search" placeholder="Mot-clé, source, concurrent…" autocomplete="off"></label>
+        <label><span>Catégorie</span><select id="category-filter"><option value="">Toutes les veilles</option><option value="technologique">Technologique</option><option value="concurrentielle">Concurrentielle</option><option value="e-reputation">E-réputation</option><option value="commerciale">Commerciale</option></select></label>
+        <label><span>Période</span><select id="period-filter"><option value="">Toute période</option><option value="7">7 derniers jours</option><option value="30">30 derniers jours</option><option value="90">90 derniers jours</option></select></label>
+        <label><span>Fiabilité</span><select id="reliability-filter"><option value="">Tous les niveaux</option><option value="verified">Évaluée</option><option value="pending">À vérifier</option><option value="reliable">Fiable (≥ 8/10)</option><option value="medium">Moyenne (6–7,5/10)</option><option value="low">Faible (&lt; 6/10)</option></select></label>
+        <label><span>Concurrent</span><select id="competitor-filter"><option value="">Tous</option><option>Feu Vert</option><option>Midas</option><option>Speedy</option><option>Euromaster</option><option>Roady</option><option>Oscaro</option></select></label>
+        <label><span>Classement</span><select id="sort-filter"><option value="date">Plus récentes</option><option value="score">Meilleure fiabilité</option></select></label>
+      </div>
+      <div class="results-meta"><span id="results-count">Chargement…</span><span id="pending-notice"></span></div>
+      <div id="article-list" class="article-list" aria-live="polite"></div>
+      <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">⌕</span><h3>Aucun résultat</h3><p>Modifiez les filtres ou vérifiez les flux de collecte.</p></div>
+      <div class="archive-note"><span aria-hidden="true">◷</span><p><strong>Archives conservées.</strong> Le filtre de période permet de retrouver les informations plus anciennes ; les données ne sont pas supprimées lors d’une actualisation.</p></div>
+    </section>
+
+    <section class="section methodology-section" id="methodologie">
+      <div class="section-heading"><div><p class="eyebrow">TRANSPARENCE AVANT TOUT</p><h2>Méthodologie de fiabilité</h2></div><span class="section-note">5 critères · 2 points chacun · pas de score sans preuves</span></div>
+      <div class="method-intro"><p>Les articles collectés automatiquement sont des <strong>pistes à vérifier</strong>. L’absence d’éléments probants ne vaut pas une note nulle : le score reste « à évaluer » jusqu’à la validation des cinq critères et de leurs justifications.</p><span class="method-equation">A + D + S + P + I <b>= /10</b></span></div>
+      <div class="criteria-grid">
+        <article><span>01</span><h3>Auteur</h3><p>Identification, expertise et reconnaissance de l’auteur.</p></article>
+        <article><span>02</span><h3>Date</h3><p>Récence adaptée à l’actualité ou validité d’une référence pérenne.</p></article>
+        <article><span>03</span><h3>Source</h3><p>Fiabilité, traçabilité et indépendance de la source.</p></article>
+        <article><span>04</span><h3>Proposition</h3><p>Qualité factuelle, pertinence, vérifiabilité et corroboration.</p></article>
+        <article><span>05</span><h3>Intention</h3><p>Finalité éditoriale, transparence et conflits d’intérêts.</p></article>
+      </div>
+      <div class="score-legend"><span class="score-pill score-very-high">9,5–10 · Très fiable</span><span class="score-pill score-high">8–9 · Fiable</span><span class="score-pill score-medium">6–7,5 · Moyenne</span><span class="score-pill score-low">3–5,5 · Peu fiable</span><span class="score-pill score-very-low">0–2,5 · Très peu fiable</span></div>
+      <details class="scoring-guide"><summary>Consulter le barème détaillé et la validation manuelle</summary><div class="guide-content">
+        <p>Chaque critère est noté par pas de 0,5 : <strong>2</strong> excellent/établi ; <strong>1,5</strong> solide avec réserve limitée ; <strong>1</strong> partiellement établi ; <strong>0,5</strong> faible ou difficile à vérifier ; <strong>0</strong> preuve de fausseté, fraude ou manipulation. Justifier chaque note individuellement.</p>
+        <p>Pour les actualités, le critère Date suit le barème fourni : moins de 7 jours = 2 ; 7–30 = 1,5 ; 31–90 = 1 ; au-delà de 90 = 0,5 ; date absente ou information obsolète = 0. Une étude annuelle ou un texte officiel encore valable doit être jugé selon sa période de validité, pas uniquement son ancienneté.</p>
+        <p>Une communication d’entreprise peut être une source de première main sans être neutre. Un avis client est un témoignage, pas un fait généralisable. Les scores enregistrés depuis cette page sont conservés dans le navigateur utilisé ; pour les partager, reporter la validation dans <code>data/articles.json</code>.</p>
+        <button class="button button-outline-dark" type="button" id="clear-local-scores">Effacer les évaluations locales</button>
+      </div></details>
+    </section>
+
+    <section class="section sources-section" id="sources">
+      <div class="section-heading"><div><p class="eyebrow">TRAÇABILITÉ</p><h2>Sources & collecte</h2></div><span class="section-note" id="source-status-summary">Statut des flux en chargement…</span></div>
+      <p class="sources-intro">La collecte utilise des flux RSS publics, sans contourner les restrictions d’accès. Les sources de référence ci-dessous sont des points de départ pour les validations ; leur présence ne signifie pas qu’un article les concernant a été collecté.</p>
+      <div id="feed-status-list" class="feed-status-grid"></div>
+      <div id="source-directory" class="source-directory"></div>
+      <p class="disclaimer">Outil indépendant à vocation pédagogique, non affilié à Norauto ou à Mobivia. Les contenus restent la propriété de leurs éditeurs. Les informations automatiques ne sont ni des faits confirmés ni des recommandations de gestion tant qu’elles n’ont pas été vérifiées.</p>
+    </section>
+  </main>
+  <footer><a class="brand" href="#accueil"><span class="brand-mark" aria-hidden="true">N</span><span>VEILLE<span class="brand-accent"> / </span>NORAUTO</span></a><span>Veille indépendante · Données ouvertes · © <span id="current-year"></span></span><a href="#methodologie">Méthodologie de fiabilité ↑</a></footer>
+</body>
+</html>

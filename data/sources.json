@@ -1,0 +1,156 @@
+{
+  "lastRefresh": "2026-12-16T13:38:06Z",
+  "feeds": [
+    {
+      "id": "news-norauto",
+      "name": "Google Actualités · Norauto",
+      "url": "https://news.google.com/rss/search?q=Norauto&hl=fr&gl=FR&ceid=FR:fr",
+      "category": "concurrentielle",
+      "status": "error",
+      "lastChecked": "2026-12-16T13:38:06Z",
+      "itemsFetched": 0,
+      "error": "<urlopen error [Errno -5] No address associated with hostname>"
+    },
+    {
+      "id": "news-auto-tech",
+      "name": "Google Actualités · Technologie automobile",
+      "url": "https://news.google.com/rss/search?q=automobile+%28%C3%A9lectrique+OR+diagnostic+OR+intelligence+artificielle%29&hl=fr&gl=FR&ceid=FR:fr",
+      "category": "technologique",
+      "status": "error",
+      "lastChecked": "2026-12-16T13:38:06Z",
+      "itemsFetched": 0,
+      "error": "<urlopen error [Errno -5] No address associated with hostname>"
+    },
+    {
+      "id": "news-competitors",
+      "name": "Google Actualités · Centres auto",
+      "url": "https://news.google.com/rss/search?q=%28Feu+Vert+OR+Midas+OR+Speedy+OR+Euromaster+OR+Roady+OR+Oscaro%29+automobile&hl=fr&gl=FR&ceid=FR:fr",
+      "category": "concurrentielle",
+      "status": "error",
+      "lastChecked": "2026-12-16T13:38:06Z",
+      "itemsFetched": 0,
+      "error": "<urlopen error [Errno -5] No address associated with hostname>"
+    },
+    {
+      "id": "news-reputation",
+      "name": "Google Actualités · Avis et réputation",
+      "url": "https://news.google.com/rss/search?q=%28Norauto+OR+%22Feu+Vert%22+OR+Midas+OR+Speedy%29+%28avis+client+OR+Trustpilot+OR+satisfaction+OR+r%C3%A9putation%29&hl=fr&gl=FR&ceid=FR:fr",
+      "category": "e-reputation",
+      "status": "not_checked",
+      "lastChecked": null,
+      "itemsFetched": 0
+    },
+    {
+      "id": "news-market",
+      "name": "Google Actualités · Marché automobile",
+      "url": "https://news.google.com/rss/search?q=march%C3%A9+automobile+France+consommateur+prix+mobilit%C3%A9&hl=fr&gl=FR&ceid=FR:fr",
+      "category": "commerciale",
+      "status": "error",
+      "lastChecked": "2026-12-16T13:38:06Z",
+      "itemsFetched": 0,
+      "error": "<urlopen error [Errno -5] No address associated with hostname>"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Norauto",
+      "url": "https://www.norauto.fr/",
+      "type": "Entreprise"
+    },
+    {
+      "name": "Mobivia",
+      "url": "https://www.mobivia.com/",
+      "type": "Groupe"
+    },
+    {
+      "name": "INSEE",
+      "url": "https://www.insee.fr/",
+      "type": "Institution"
+    },
+    {
+      "name": "ADEME",
+      "url": "https://www.ademe.fr/",
+      "type": "Institution"
+    },
+    {
+      "name": "Ministère de l’Économie",
+      "url": "https://www.economie.gouv.fr/",
+      "type": "Institution"
+    },
+    {
+      "name": "Ministère de la Transition écologique",
+      "url": "https://www.ecologie.gouv.fr/",
+      "type": "Institution"
+    },
+    {
+      "name": "Légifrance",
+      "url": "https://www.legifrance.gouv.fr/",
+      "type": "Texte officiel"
+    },
+    {
+      "name": "Mobilians",
+      "url": "https://www.mobilians.fr/",
+      "type": "Filière"
+    },
+    {
+      "name": "PFA · Plateforme automobile",
+      "url": "https://www.pfa-auto.fr/",
+      "type": "Filière"
+    },
+    {
+      "name": "L’Argus",
+      "url": "https://www.largus.fr/",
+      "type": "Presse spécialisée"
+    },
+    {
+      "name": "Journal de l’Automobile",
+      "url": "https://www.journalauto.com/",
+      "type": "Presse spécialisée"
+    },
+    {
+      "name": "Auto Infos",
+      "url": "https://www.auto-infos.fr/",
+      "type": "Presse spécialisée"
+    },
+    {
+      "name": "Feu Vert",
+      "url": "https://www.feuvert.fr/",
+      "type": "Concurrent"
+    },
+    {
+      "name": "Midas",
+      "url": "https://www.midas.fr/",
+      "type": "Concurrent"
+    },
+    {
+      "name": "Speedy",
+      "url": "https://www.speedy.fr/",
+      "type": "Concurrent"
+    },
+    {
+      "name": "Euromaster",
+      "url": "https://www.euromaster.fr/",
+      "type": "Concurrent"
+    },
+    {
+      "name": "Roady",
+      "url": "https://www.roady.fr/",
+      "type": "Concurrent"
+    },
+    {
+      "name": "Oscaro",
+      "url": "https://www.oscaro.com/",
+      "type": "Concurrent"
+    },
+    {
+      "name": "Avis Google",
+      "url": "https://support.google.com/business/answer/3474122?hl=fr",
+      "type": "Témoignages clients"
+    },
+    {
+      "name": "Trustpilot",
+      "url": "https://fr.trustpilot.com/",
+      "type": "Témoignages clients"
+    }
+  ]
+}
