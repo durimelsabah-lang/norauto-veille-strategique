@@ -359,12 +359,12 @@ def fetch_article_content(article: dict) -> dict:
         canonical_url = final_url if final_host and "google." not in final_host else article.get("url", "")
         return {
             "content": content,
-            "access": "full" if len(content) >= 300 else "limited",
+            "access": "full" if len(content) >= 300 else "limited" if len(content) >= 80 else "inaccessible",
             "author": author,
             "publishedAt": normalize_publication_date(published),
             "description": description[:600],
             "url": canonical_url,
-            "error": "" if content else "Aucun texte principal exploitable trouvé dans la page."
+            "error": "" if len(content) >= 80 else "Aucun texte principal exploitable trouvé dans la page."
         }
     except (HTTPError, URLError, TimeoutError, OSError, UnicodeError, ValueError) as error:
         return {"content": "", "access": "inaccessible", "error": str(error)[:240]}
@@ -609,6 +609,40 @@ def summary_is_redundant(title: str, summary: str) -> bool:
     )
 
 
+def is_generic_aggregator_description(value: str) -> bool:
+    normalized = re.sub(r"\s+", " ", value.casefold()).strip()
+    return any(
+        phrase in normalized
+        for phrase in (
+            "comprehensive up-to-date news coverage",
+            "aggregated from sources all over the world by google news",
+            "google news is a news aggregator",
+        )
+    )
+
+
+def sanitize_cached_article(article: dict) -> None:
+    if not is_generic_aggregator_description(str(article.get("summary", ""))):
+        return
+    content_length = int(article.get("contentLength") or 0)
+    if article.get("contentAccess") == "limited" and content_length < 80:
+        article["contentAccess"] = "inaccessible"
+        article["contentError"] = "La page accessible ne contient pas le texte exploitable de la publication."
+        article["summary"] = "Le flux RSS ne fournit pas de résumé distinct. Le texte original n’a pas pu être récupéré ; consulter le lien source."
+        article["summaryQuality"] = "résumé indisponible"
+        proposition_score, proposition_reason, proposition_evidence = score_proposition(article, "")
+        article["assessment"]["proposition"] = {
+            "score": proposition_score,
+            "reason": proposition_reason,
+            "evidence": proposition_evidence,
+        }
+        article["score"] = round(sum(item["score"] for item in article["assessment"].values()), 1)
+        article["analysisNotes"] = (
+            str(article.get("analysisNotes", ""))
+            + " La page renvoyait une description générique de l’agrégateur, non le résumé de l’article."
+        ).strip()
+
+
 def analyse_article(article: dict, content_info: dict, corpus: list[dict], source_catalog: list[dict]) -> str:
     if not article.get("author") and content_info.get("author"):
         article["author"] = content_info["author"][:180]
@@ -618,10 +652,16 @@ def analyse_article(article: dict, content_info: dict, corpus: list[dict], sourc
     article["contentAccess"] = content_info.get("access", "inaccessible")
     article["contentLength"] = len(content_info.get("content", ""))
     article["contentError"] = content_info.get("error", "")
-    if (summary_is_redundant(article.get("title", ""), article.get("summary", "")) and content_info.get("description")):
-        article["summary"] = content_info["description"]
+    current_summary = article.get("summary", "")
+    page_description = content_info.get("description", "")
+    usable_page_description = page_description and not is_generic_aggregator_description(page_description)
+    if (
+        (summary_is_redundant(article.get("title", ""), current_summary) or is_generic_aggregator_description(current_summary))
+        and usable_page_description
+    ):
+        article["summary"] = page_description
         article["summaryQuality"] = "description de la page"
-    elif not summary_is_redundant(article.get("title", ""), article.get("summary", "")):
+    elif not summary_is_redundant(article.get("title", ""), current_summary) and not is_generic_aggregator_description(current_summary):
         article["summaryQuality"] = "résumé RSS"
     else:
         article["summary"] = (
@@ -905,6 +945,8 @@ def main() -> int:
         key=lambda item: item.get("publishedAt") or "",
         reverse=True
     )
+    for item in ordered:
+        sanitize_cached_article(item)
     for item in ordered:
         published = item.get("publishedAt")
         if published:

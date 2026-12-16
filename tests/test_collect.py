@@ -23,6 +23,26 @@ class ReliabilityScoringTests(unittest.TestCase):
             )
         )
 
+    def test_generic_google_news_description_is_not_kept_as_article_summary(self):
+        article = {
+            "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+            "summaryQuality": "description de la page",
+            "contentAccess": "limited",
+            "contentLength": 11,
+            "assessment": {
+                key: {"score": 1.0, "reason": "Initial reason.", "evidence": ""}
+                for key in ("author", "date", "source", "proposition", "intention")
+            },
+            "score": 5.0,
+            "analysisNotes": "Analyse par règles.",
+        }
+        collector.sanitize_cached_article(article)
+        self.assertEqual(article["contentAccess"], "inaccessible")
+        self.assertEqual(article["summaryQuality"], "résumé indisponible")
+        self.assertNotIn("Google News", article["summary"])
+        self.assertEqual(article["assessment"]["proposition"]["score"], 0.5)
+        self.assertEqual(article["score"], 4.5)
+
     def test_missing_author_and_inaccessible_content_receive_conservative_scores(self):
         self.assertEqual(collector.score_author({"author": ""})[0], 0.5)
         self.assertEqual(
