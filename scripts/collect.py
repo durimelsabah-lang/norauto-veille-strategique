@@ -22,6 +22,29 @@ ARTICLES_PATH = ROOT / "data" / "articles.json"
 SOURCES_PATH = ROOT / "data" / "sources.json"
 USER_AGENT = "NorautoStrategicWatch/1.0 (educational RSS reader; public contact via repository)"
 TRACKING_PARAMS = {"fbclid", "gclid", "mc_cid", "mc_eid"}
+AUTOMOTIVE_TERMS = (
+    "automobile", "automobiles", "automotive", "auto", "voiture", "voitures",
+    "véhicule", "véhicules", "mécanique", "mécanicien", "garage", "garagiste",
+    "atelier", "pneu", "pneus", "pneumatique", "réparation", "réparateur",
+    "carrosserie", "pare-brise", "moteur", "mobilité", "centre auto",
+    "centres auto", "centre autos", "centres autos", "concessionnaire",
+    "conduite", "Norauto"
+)
+TECH_TERMS = (
+    "innovation", "ia", "intelligence artificielle", "diagnostic", "digitalisation",
+    "digital", "électronique", "électrique", "hybride", "équipement",
+    "batterie", "recharge", "automatisé", "technologie"
+)
+COMMERCIAL_TERMS = (
+    "prix", "promotion", "offre", "consommateur", "marché", "vente",
+    "commercial", "fidélisation", "achat", "distribution", "service",
+    "chiffre d'affaires", "part de marché"
+)
+REPUTATION_TERMS = (
+    "avis client", "avis consommateur", "trustpilot", "satisfaction",
+    "insatisfaction", "réputation", "commentaire", "note google", "review"
+)
+COMPETITOR_NAMES = ("Feu Vert", "Midas", "Speedy", "Euromaster", "Roady", "Oscaro")
 
 
 def now_utc() -> datetime:
@@ -92,8 +115,8 @@ def parsed_date(entry: dict) -> str | None:
 def classify_title(title: str, summary: str, default_category: str) -> tuple[str, list[str]]:
     text = f"{title} {summary}".casefold()
     competitors = [
-        name for name in ("Feu Vert", "Midas", "Speedy", "Euromaster", "Roady", "Oscaro")
-        if name.casefold() in text
+        name for name in COMPETITOR_NAMES
+        if (is_feu_vert_brand(text) if name == "Feu Vert" else name.casefold() in text)
     ]
     if any(term in text for term in ("avis client", "avis consommateur", "satisfaction", "insatisfaction", "trustpilot", "réputation")):
         category = "e-reputation"
@@ -106,6 +129,42 @@ def classify_title(title: str, summary: str, default_category: str) -> tuple[str
     else:
         category = default_category
     return category, competitors
+
+
+def contains_any(text: str, terms: tuple[str, ...]) -> bool:
+    return any(re.search(rf"(?<!\w){re.escape(term.casefold())}(?!\w)", text) for term in terms)
+
+
+def is_feu_vert_brand(text: str) -> bool:
+    brand_context = (
+        "enseigne feu vert", "réseau feu vert", "centre auto feu vert",
+        "centres auto feu vert", "feu vert lance", "feu vert ouvre",
+        "feu vert annonce", "feu vert propose", "feu vert déploie",
+        "feu vert recrute", "feu vert rachète", "feu vert vend",
+        "chez feu vert", "feuvert.fr"
+    )
+    return "feu vert" in text and any(context in text for context in brand_context)
+
+
+def is_relevant(title: str, summary: str, category: str) -> bool:
+    text = f"{title} {summary}".casefold()
+    has_auto_context = contains_any(text, AUTOMOTIVE_TERMS)
+    has_tech_context = contains_any(text, TECH_TERMS)
+    has_commercial_context = contains_any(text, COMMERCIAL_TERMS)
+    has_reputation_context = contains_any(text, REPUTATION_TERMS)
+    has_competitor = "norauto" in text or any(
+        is_feu_vert_brand(text) if name == "Feu Vert" else name.casefold() in text
+        for name in COMPETITOR_NAMES
+    )
+    if category == "technologique":
+        return has_auto_context and has_tech_context
+    if category == "concurrentielle":
+        return has_competitor and (has_auto_context or has_commercial_context)
+    if category == "e-reputation":
+        return has_auto_context and has_reputation_context
+    if category == "commerciale":
+        return has_auto_context and has_commercial_context
+    return False
 
 
 def fetch_feed(url: str) -> bytes:
@@ -124,6 +183,8 @@ def make_candidate(entry: dict, feed: dict, consulted_at: str) -> dict | None:
     summary = plain_text(entry.get("summary", ""))
     if not summary and entry.get("content"):
         summary = plain_text(entry["content"][0].get("value", ""))
+    if not is_relevant(title, summary, feed["category"]):
+        return None
     category, competitors = classify_title(title, summary, feed["category"])
     author = plain_text(entry.get("author", ""))
     published_at = parsed_date(entry)
@@ -170,7 +231,16 @@ def main() -> int:
     items = article_data.get("items", [])
     if not isinstance(items, list):
         raise ValueError("Le champ items de data/articles.json doit être une liste.")
-    by_id = {item.get("id"): item for item in items if isinstance(item, dict) and item.get("id")}
+    retained_items = [
+        item for item in items
+        if isinstance(item, dict)
+        and item.get("id")
+        and (
+            item.get("verificationStatus") == "verified"
+            or is_relevant(item.get("title", ""), item.get("summary", ""), item.get("category", ""))
+        )
+    ]
+    by_id = {item["id"]: item for item in retained_items}
     feeds = source_data.get("feeds", [])
     if not isinstance(feeds, list):
         raise ValueError("Le champ feeds de data/sources.json doit être une liste.")
