@@ -64,7 +64,7 @@
         <span class="section-note">Indicateurs calculés sur les informations collectées</span>
       </div>
       <div class="stat-grid">
-        <article class="stat-card stat-primary"><span class="stat-label">Informations collectées</span><strong id="stat-total">—</strong><span id="stat-verified" class="stat-foot">dont — vérifiées</span></article>
+        <article class="stat-card stat-primary"><span class="stat-label">Informations collectées</span><strong id="stat-total">—</strong><span id="stat-verified" class="stat-foot">— analysées automatiquement</span></article>
         <article class="stat-card"><span class="stat-label">Score moyen</span><strong id="stat-average">—<small>/10</small></strong><span class="stat-foot">sur les informations évaluées</span></article>
         <article class="stat-card"><span class="stat-label">Sources fiables</span><strong id="stat-reliable">—</strong><span class="stat-foot">score de 8/10 ou plus</span></article>
         <article class="stat-card"><span class="stat-label">Flux accessibles</span><strong id="stat-feeds">—</strong><span class="stat-foot">dernière vérification des flux</span></article>
@@ -78,13 +78,13 @@
     <section class="section intelligence-section" id="analyse">
       <div class="section-heading">
         <div><p class="eyebrow">DU SIGNAL À LA DÉCISION</p><h2>Analyse stratégique</h2></div>
-        <span class="section-note">Synthèse automatique des informations vérifiées uniquement</span>
+        <span class="section-note">Synthèse automatique des articles analysés, avec limites explicites</span>
       </div>
       <div class="insight-grid">
         <article class="insight-card opportunity"><div class="insight-icon" aria-hidden="true">↗</div><div><p class="eyebrow">À SAISIR</p><h3>Opportunités</h3><ul id="opportunities-list"><li>En attente d’informations vérifiées.</li></ul></div></article>
         <article class="insight-card threat"><div class="insight-icon" aria-hidden="true">↘</div><div><p class="eyebrow">À ANTICIPER</p><h3>Menaces</h3><ul id="threats-list"><li>En attente d’informations vérifiées.</li></ul></div></article>
       </div>
-      <article class="panel weekly-panel"><div><p class="eyebrow">POINT HEBDOMADAIRE</p><h3>Synthèse de la semaine</h3><p class="weekly-meta" id="weekly-meta">La synthèse n’inclut que des informations évaluées et vérifiées.</p></div><div id="weekly-summary" class="weekly-summary">Aucun signal vérifié cette semaine. Les éléments en attente de validation ne sont pas interprétés.</div></article>
+      <article class="panel weekly-panel"><div><p class="eyebrow">POINT HEBDOMADAIRE</p><h3>Synthèse de la semaine</h3><p class="weekly-meta" id="weekly-meta">Synthèse des articles analysés automatiquement ; les faits restent à recouper.</p></div><div id="weekly-summary" class="weekly-summary">Aucun signal analysé cette semaine.</div></article>
     </section>
 
     <section class="section feed-section" id="informations">
@@ -96,7 +96,7 @@
         <label class="search-control"><span>Recherche</span><input id="search-input" type="search" placeholder="Mot-clé, source, concurrent…" autocomplete="off"></label>
         <label><span>Catégorie</span><select id="category-filter"><option value="">Toutes les veilles</option><option value="technologique">Technologique</option><option value="concurrentielle">Concurrentielle</option><option value="e-reputation">E-réputation</option><option value="commerciale">Commerciale</option></select></label>
         <label><span>Période</span><select id="period-filter"><option value="">Toute période</option><option value="7">7 derniers jours</option><option value="30">30 derniers jours</option><option value="90">90 derniers jours</option></select></label>
-        <label><span>Fiabilité</span><select id="reliability-filter"><option value="">Tous les niveaux</option><option value="verified">Évaluée</option><option value="pending">À vérifier</option><option value="reliable">Fiable (≥ 8/10)</option><option value="medium">Moyenne (6–7,5/10)</option><option value="low">Faible (&lt; 6/10)</option></select></label>
+        <label><span>Fiabilité</span><select id="reliability-filter"><option value="">Tous les niveaux</option><option value="analyzed">Analysée automatiquement</option><option value="pending">À analyser</option><option value="reliable">Fiable (≥ 8/10)</option><option value="medium">Moyenne (6–7,5/10)</option><option value="low">Faible (&lt; 6/10)</option></select></label>
         <label><span>Concurrent</span><select id="competitor-filter"><option value="">Tous</option><option>Feu Vert</option><option>Midas</option><option>Speedy</option><option>Euromaster</option><option>Roady</option><option>Oscaro</option></select></label>
         <label><span>Classement</span><select id="sort-filter"><option value="date">Plus récentes</option><option value="score">Meilleure fiabilité</option></select></label>
       </div>
@@ -107,8 +107,8 @@
     </section>
 
     <section class="section methodology-section" id="methodologie">
-      <div class="section-heading"><div><p class="eyebrow">TRANSPARENCE AVANT TOUT</p><h2>Méthodologie de fiabilité</h2></div><span class="section-note">5 critères · 2 points chacun · pas de score sans preuves</span></div>
-      <div class="method-intro"><p>Les articles collectés automatiquement sont des <strong>pistes à vérifier</strong>. L’absence d’éléments probants ne vaut pas une note nulle : le score reste « à évaluer » jusqu’à la validation des cinq critères et de leurs justifications.</p><span class="method-equation">A + D + S + P + I <b>= /10</b></span></div>
+      <div class="section-heading"><div><p class="eyebrow">TRANSPARENCE AVANT TOUT</p><h2>Méthodologie de fiabilité</h2></div><span class="section-note">5 critères notés automatiquement · 0 à 2 par pas de 0,5</span></div>
+      <div class="method-intro"><p>Chaque article est analysé à partir des métadonnées RSS, des métadonnées de page et du texte public accessible. Les notes sont calculées sans hasard ; une information manquante reçoit une note prudente et une justification. L’analyse automatique <strong>n’est pas une certification de la véracité</strong> et expose les limites d’accès et de corroboration.</p><span class="method-equation">A + D + S + P + I <b>= /10</b></span></div>
       <div class="criteria-grid">
         <article><span>01</span><h3>Auteur</h3><p>Identification, expertise et reconnaissance de l’auteur.</p></article>
         <article><span>02</span><h3>Date</h3><p>Récence adaptée à l’actualité ou validité d’une référence pérenne.</p></article>
@@ -117,20 +117,21 @@
         <article><span>05</span><h3>Intention</h3><p>Finalité éditoriale, transparence et conflits d’intérêts.</p></article>
       </div>
       <div class="score-legend"><span class="score-pill score-very-high">9,5–10 · Très fiable</span><span class="score-pill score-high">8–9 · Fiable</span><span class="score-pill score-medium">6–7,5 · Moyenne</span><span class="score-pill score-low">3–5,5 · Peu fiable</span><span class="score-pill score-very-low">0–2,5 · Très peu fiable</span></div>
-      <details class="scoring-guide"><summary>Consulter le barème détaillé et la validation manuelle</summary><div class="guide-content">
-        <p>Chaque critère est noté par pas de 0,5 : <strong>2</strong> excellent/établi ; <strong>1,5</strong> solide avec réserve limitée ; <strong>1</strong> partiellement établi ; <strong>0,5</strong> faible ou difficile à vérifier ; <strong>0</strong> preuve de fausseté, fraude ou manipulation. Justifier chaque note individuellement.</p>
-        <p>Pour les actualités, le critère Date suit le barème fourni : moins de 7 jours = 2 ; 7–30 = 1,5 ; 31–90 = 1 ; au-delà de 90 = 0,5 ; date absente ou information obsolète = 0. Une étude annuelle ou un texte officiel encore valable doit être jugé selon sa période de validité, pas uniquement son ancienneté.</p>
-        <p>Une communication d’entreprise peut être une source de première main sans être neutre. Un avis client est un témoignage, pas un fait généralisable. Les scores enregistrés depuis cette page sont conservés dans le navigateur utilisé ; pour les partager, reporter la validation dans <code>data/articles.json</code>.</p>
+      <details class="scoring-guide"><summary>Consulter le barème automatique et ses limites</summary><div class="guide-content">
+        <p>L’auteur absent reçoit <strong>0,5/2</strong> ; un auteur nommé sans expertise démontrée reçoit <strong>1/2</strong>. L’algorithme ne prétend pas vérifier indépendamment une biographie. Chaque critère conserve une justification et, lorsque disponible, un indice issu des métadonnées ou du texte.</p>
+        <p>Pour l’actualité : moins de 7 jours = 2 ; 7–30 jours = 1,5 ; 31–90 jours = 1 ; plus de 90 jours = 0,5 ; date absente ou future = 0. Études et références annuelles bénéficient d’un ajustement limité, signalé sans présumer de leur validité actuelle.</p>
+        <p>La crédibilité de source s’appuie sur le référentiel et l’identification de l’éditeur ; une communication d’entreprise n’est pas présumée neutre. Le rapprochement de titres entre publications est un indice de recoupement, pas une preuve d’indépendance. Les avis clients sont des témoignages, pas des faits généralisables. Une API IA peut enrichir les critères sémantiques ; sans clé, les règles prudentes s’appliquent à tous les articles.</p>
+        <p>La correction locale facultative est conservée dans ce navigateur seulement ; elle ne remplace ni les notes automatiques ni le JSON partagé.</p>
         <button class="button button-outline-dark" type="button" id="clear-local-scores">Effacer les évaluations locales</button>
       </div></details>
     </section>
 
     <section class="section sources-section" id="sources">
       <div class="section-heading"><div><p class="eyebrow">TRAÇABILITÉ</p><h2>Sources & collecte</h2></div><span class="section-note" id="source-status-summary">Statut des flux en chargement…</span></div>
-      <p class="sources-intro">La collecte utilise des flux RSS publics, sans contourner les restrictions d’accès. Les sources de référence ci-dessous sont des points de départ pour les validations ; leur présence ne signifie pas qu’un article les concernant a été collecté.</p>
+      <p class="sources-intro">La collecte utilise des flux RSS publics et tente de récupérer les pages originales accessibles, sans contourner les restrictions d’accès. Une page inaccessible est explicitement marquée et entraîne une notation prudente. Les sources de référence ci-dessous sont des points de départ, pas une preuve qu’un article les concernant a été collecté.</p>
       <div id="feed-status-list" class="feed-status-grid"></div>
       <div id="source-directory" class="source-directory"></div>
-      <p class="disclaimer">Outil indépendant à vocation pédagogique, non affilié à Norauto ou à Mobivia. Les contenus restent la propriété de leurs éditeurs. Les informations automatiques ne sont ni des faits confirmés ni des recommandations de gestion tant qu’elles n’ont pas été vérifiées.</p>
+      <p class="disclaimer">Outil indépendant à vocation pédagogique, non affilié à Norauto ou à Mobivia. Les contenus restent la propriété de leurs éditeurs. Les scores automatiques évaluent des indices et leur traçabilité ; ils ne prouvent pas à eux seuls les faits, la neutralité d’une source ou une recommandation de gestion.</p>
     </section>
   </main>
   <footer><a class="brand" href="#accueil"><span class="brand-mark" aria-hidden="true">N</span><span>VEILLE<span class="brand-accent"> / </span>NORAUTO</span></a><span>Veille indépendante · Données ouvertes · © <span id="current-year"></span></span><a href="#methodologie">Méthodologie de fiabilité ↑</a></footer>

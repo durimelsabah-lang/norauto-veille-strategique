@@ -27,6 +27,7 @@ const localScores = () => {
 const localReview = (article) => localScores()[article.id] || null;
 const getAssessment = (article) => localReview(article)?.assessment || localReview(article) || article.assessment || {};
 const isVerified = (article) => article.verificationStatus === "verified" || localReview(article)?.verificationStatus === "verified";
+const isAnalyzed = (article) => ["analyzed", "verified"].includes(article.verificationStatus) || isVerified(article);
 const criterionScores = (assessment) => CRITERIA.map(([key]) => assessment[key]?.score);
 const isRated = (assessment) => criterionScores(assessment).every((score) => score !== null && score !== undefined && score !== "" && Number.isFinite(Number(score)) && Number(score) >= 0 && Number(score) <= 2);
 const scoreOf = (article) => {
@@ -53,7 +54,7 @@ const formatDate = (value) => {
   if (Number.isNaN(date.getTime())) return "Date non renseignée";
   return new Intl.DateTimeFormat("fr-FR", { dateStyle: "medium", timeZone: "Europe/Paris" }).format(date);
 };
-const trustedArticles = () => articles.filter((article) => isVerified(article) && scoreOf(article) !== null);
+const trustedArticles = () => articles.filter((article) => isAnalyzed(article) && scoreOf(article) !== null);
 const sourceName = (article) => article.source || "Source non renseignée";
 
 async function loadData() {
@@ -82,18 +83,18 @@ function renderAll() {
 }
 
 function renderStats() {
-  const verified = trustedArticles();
+  const evaluated = trustedArticles();
   const rated = articles.map(scoreOf).filter((score) => score !== null);
   const reliable = rated.filter((score) => score >= 8).length;
   const okFeeds = (sourcesData.feeds || []).filter((feed) => feed.status === "ok").length;
   $("#stat-total").textContent = articles.length;
-  $("#stat-verified").textContent = `dont ${verified.length} vérifiée${verified.length > 1 ? "s" : ""}`;
+  $("#stat-verified").textContent = `${evaluated.length} évaluée${evaluated.length > 1 ? "s" : ""} automatiquement`;
   $("#stat-average").innerHTML = `${rated.length ? (rated.reduce((a, b) => a + b, 0) / rated.length).toFixed(1).replace(".", ",") : "—"}<small>/10</small>`;
   $("#stat-reliable").textContent = rated.length ? `${Math.round(reliable / rated.length * 100)} %` : "—";
   $("#stat-feeds").textContent = `${okFeeds}/${(sourcesData.feeds || []).length}`;
-  $("#pending-notice").textContent = articles.some((article) => !article.verificationStatus || article.verificationStatus !== "verified")
-    ? "Les pistes non vérifiées sont exclues des analyses."
-    : "";
+  $("#pending-notice").textContent = articles.some((article) => !isAnalyzed(article) || scoreOf(article) === null)
+    ? "Les articles en attente sont exclus des analyses."
+    : "Les scores automatiques évaluent des indices ; ils ne prouvent pas à eux seuls l’exactitude des faits.";
 }
 
 function renderCharts() {
@@ -120,7 +121,7 @@ function renderCharts() {
   ];
   const scoreConfig = {
     type: "bar",
-    data: { labels: ["Très fiable", "Fiable", "Moyenne", "Faible", "Très faible", "À évaluer"], datasets: [{ data: levels, backgroundColor: ["#11653a", "#8dcc9e", "#f0ca55", "#e8a06a", "#df7872", "#c5ccd5"], borderRadius: 4, maxBarThickness: 31 }] },
+    data: { labels: ["Très fiable", "Fiable", "Moyenne", "Faible", "Très faible", "À analyser"], datasets: [{ data: levels, backgroundColor: ["#11653a", "#8dcc9e", "#f0ca55", "#e8a06a", "#df7872", "#c5ccd5"], borderRadius: 4, maxBarThickness: 31 }] },
     options: { indexAxis: "y", maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { beginAtZero: true, ticks: { precision: 0, font: { size: 9 } }, grid: { color: "#edf0f3" } }, y: { grid: { display: false }, ticks: { font: { size: 10 } } } } }
   };
   if (categoryChart) categoryChart.destroy();
@@ -135,13 +136,13 @@ function renderInsights() {
     const values = [...new Set(verified.flatMap((article) => Array.isArray(article[field]) ? article[field] : (article[field] ? [article[field]] : [])))].slice(0, 4);
     $(selector).innerHTML = values.length ? values.map((value) => `<li>${escapeHtml(value)}</li>`).join("") : `<li>${escapeHtml(empty)}</li>`;
   };
-  listFor("opportunities", "#opportunities-list", "Aucune opportunité documentée parmi les informations vérifiées.");
-  listFor("threats", "#threats-list", "Aucune menace documentée parmi les informations vérifiées.");
+  listFor("opportunities", "#opportunities-list", "Aucune opportunité individualisée avec des preuves suffisantes.");
+  listFor("threats", "#threats-list", "Aucune menace individualisée avec des preuves suffisantes.");
   const weekAgo = Date.now() - 7 * 86400000;
   const weekSignals = verified.filter((article) => new Date(article.publishedAt).getTime() >= weekAgo);
-  $("#weekly-meta").textContent = `${weekSignals.length} signal${weekSignals.length > 1 ? "aux" : ""} vérifié${weekSignals.length > 1 ? "s" : ""} publié${weekSignals.length > 1 ? "s" : ""} au cours des 7 derniers jours.`;
+  $("#weekly-meta").textContent = `${weekSignals.length} signal${weekSignals.length > 1 ? "aux" : ""} analysé${weekSignals.length > 1 ? "s" : ""} automatiquement au cours des 7 derniers jours.`;
   if (!weekSignals.length) {
-    $("#weekly-summary").textContent = "Aucun signal vérifié cette semaine. Les éléments en attente de validation ne sont pas interprétés.";
+    $("#weekly-summary").textContent = "Aucun signal analysé cette semaine. Les articles en attente ne sont pas interprétés.";
     return;
   }
   const categorySummary = Object.entries(CATEGORY_LABELS)
@@ -152,7 +153,7 @@ function renderInsights() {
   const leadSignals = weekSignals.slice(0, 3)
     .map((article) => `${article.title} — ${sourceName(article)} (${formatDate(article.publishedAt)})`)
     .join(" · ");
-  $("#weekly-summary").textContent = `${weekSignals.length} signal${weekSignals.length > 1 ? "aux" : ""} vérifié${weekSignals.length > 1 ? "s" : ""}${categorySummary ? ` réparti${weekSignals.length > 1 ? "s" : ""} entre ${categorySummary}` : ""}. À retenir : ${leadSignals}`;
+  $("#weekly-summary").textContent = `${weekSignals.length} signal${weekSignals.length > 1 ? "aux" : ""} analysé${weekSignals.length > 1 ? "s" : ""}${categorySummary ? ` réparti${weekSignals.length > 1 ? "s" : ""} entre ${categorySummary}` : ""}. À retenir : ${leadSignals}`;
 }
 
 function filteredArticles() {
@@ -164,14 +165,14 @@ function filteredArticles() {
   const cutoff = period ? Date.now() - period * 86400000 : null;
   return articles.filter((article) => {
     const score = scoreOf(article);
-    const verified = isVerified(article) && score !== null;
+    const analyzed = isAnalyzed(article) && score !== null;
     const searchable = [article.title, article.summary, article.source, article.author, article.competitor, ...(article.competitors || [])].join(" ").toLocaleLowerCase("fr");
     if (query && !searchable.includes(query)) return false;
     if (category && article.category !== category) return false;
     if (cutoff && (!article.publishedAt || new Date(article.publishedAt).getTime() < cutoff)) return false;
     if (competitor && !(article.competitor === competitor || (article.competitors || []).includes(competitor) || searchable.includes(competitor.toLocaleLowerCase("fr")))) return false;
-    if (reliability === "verified" && !verified) return false;
-    if (reliability === "pending" && verified) return false;
+    if (["analyzed", "verified"].includes(reliability) && !analyzed) return false;
+    if (reliability === "pending" && analyzed) return false;
     if (reliability === "reliable" && (score === null || score < 8)) return false;
     if (reliability === "medium" && (score === null || score < 6 || score >= 8)) return false;
     if (reliability === "low" && (score === null || score >= 6)) return false;
@@ -187,7 +188,7 @@ function criteriaHtml(article) {
   return `<details class="criteria-details"><summary>Voir le détail des cinq critères</summary><ul class="criteria-list">${CRITERIA.map(([key, label]) => {
     const item = assessment[key] || {};
     const score = item.score !== null && item.score !== undefined && item.score !== "" && Number.isFinite(Number(item.score)) ? `${Number(item.score).toLocaleString("fr-FR")}/2` : "Non évalué";
-    return `<li><strong>${label} · ${score}</strong><br>${escapeHtml(item.reason || "Justification non renseignée.")}</li>`;
+    return `<li><strong>${label} · ${score}</strong><br>${escapeHtml(item.reason || "Justification non renseignée.")}${item.evidence ? `<br><span class="criterion-evidence">Indice : ${escapeHtml(item.evidence)}</span>` : ""}</li>`;
   }).join("")}</ul></details>`;
 }
 
@@ -197,24 +198,28 @@ function reviewForm(article) {
     const value = assessment[key] || {};
     return `<label>${label}<select name="${key}-score" required><option value="">Note…</option>${[0, .5, 1, 1.5, 2].map((score) => `<option value="${score}" ${value.score !== null && value.score !== undefined && Number(value.score) === score ? "selected" : ""}>${score.toLocaleString("fr-FR")} / 2</option>`).join("")}</select><input name="${key}-reason" required minlength="8" value="${escapeHtml(value.reason || "")}" placeholder="Justifier la note"></label>`;
   }).join("");
-  return `<details class="manual-review"><summary>Évaluer manuellement les critères</summary><form class="review-form" data-id="${escapeHtml(article.id)}"><div class="review-fields">${fields}</div><div class="review-actions"><button type="submit">Enregistrer l’évaluation locale</button><small>Conservée uniquement dans ce navigateur.</small></div></form></details>`;
+  return `<details class="manual-review"><summary>Correction locale facultative du score automatique</summary><form class="review-form" data-id="${escapeHtml(article.id)}"><div class="review-fields">${fields}</div><div class="review-actions"><button type="submit">Enregistrer la correction locale</button><small>Optionnelle, conservée uniquement dans ce navigateur.</small></div></form></details>`;
 }
 
 function articleCard(article) {
   const score = scoreOf(article);
   const className = scoreClass(score);
-  const verified = isVerified(article) && score !== null;
+  const analyzed = isAnalyzed(article) && score !== null;
+  const statusLabel = article.verificationStatus === "verified" || localReview(article)?.verificationStatus === "verified"
+    ? "Vérifiée manuellement"
+    : analyzed ? "Analysée automatiquement" : "En attente d’analyse";
   const safeUrl = (() => { try { const url = new URL(article.url); return ["http:", "https:"].includes(url.protocol) ? url.href : ""; } catch { return ""; } })();
   const title = safeUrl ? `<a href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(article.title || "Titre non renseigné")} ↗</a>` : escapeHtml(article.title || "Titre non renseigné");
   const archiveLabel = article.archived ? '<span class="status-tag">Archive</span>' : "";
   const impact = article.potentialImpact || article.consequences;
   return `<article class="article-card">
-    <div class="article-topline"><span class="category-tag">${escapeHtml(CATEGORY_LABELS[article.category] || "Catégorie à confirmer")}</span><span class="status-tag ${verified ? "verified" : ""}">${verified ? "Vérifiée" : "À vérifier"}</span>${archiveLabel}<span class="article-date">Publié le ${escapeHtml(formatDate(article.publishedAt))}</span></div>
+    <div class="article-topline"><span class="category-tag">${escapeHtml(CATEGORY_LABELS[article.category] || "Catégorie à confirmer")}</span><span class="status-tag ${analyzed ? "verified" : ""}">${escapeHtml(statusLabel)}</span>${archiveLabel}<span class="article-date">Publié le ${escapeHtml(formatDate(article.publishedAt))}</span></div>
     <h3>${title}</h3>
     <p class="article-summary">${escapeHtml(article.summary || "Aucun résumé disponible dans la source.")}</p>
-    <div class="article-meta"><span><strong>Source :</strong> ${escapeHtml(sourceName(article))}</span><span><strong>Auteur :</strong> ${escapeHtml(article.author || "Non identifié")}${article.authorExpertise ? ` · ${escapeHtml(article.authorExpertise)}` : ""}</span><span><strong>Consulté le :</strong> ${escapeHtml(formatDate(article.consultedAt))}</span></div>
+    <div class="article-meta"><span><strong>Source :</strong> ${escapeHtml(sourceName(article))}</span><span><strong>Auteur :</strong> ${escapeHtml(article.author || "Non identifié")}${article.authorExpertise ? ` · ${escapeHtml(article.authorExpertise)}` : " · expertise non établie"}</span><span><strong>Consulté le :</strong> ${escapeHtml(formatDate(article.consultedAt))}</span><span><strong>Texte source :</strong> ${{ full: "accessible", limited: "partiel", inaccessible: "inaccessible" }[article.contentAccess] || "non récupéré"}</span><span><strong>Analyse :</strong> ${escapeHtml(article.analysisMethod || "en attente")}</span></div>
     ${impact ? `<div class="article-impact"><strong>Conséquence potentielle :</strong> ${escapeHtml(impact)}</div>` : ""}
-    ${article.opportunities?.length || article.threats?.length ? `<div class="article-meta">${article.opportunities?.length ? `<span><strong>Opportunité :</strong> ${escapeHtml(article.opportunities.join("; "))}</span>` : ""}${article.threats?.length ? `<span><strong>Menace :</strong> ${escapeHtml(article.threats.join("; "))}</span>` : ""}</div>` : ""}
+    ${article.opportunities?.length || article.threats?.length ? `<div class="article-impact">${article.opportunities?.length ? `<div><strong>Opportunité :</strong> ${escapeHtml(article.opportunities.join("; "))}</div>` : ""}${article.threats?.length ? `<div><strong>Menace :</strong> ${escapeHtml(article.threats.join("; "))}</div>` : ""}${article.strategicEvidence ? `<div class="criterion-evidence">Indice : ${escapeHtml(article.strategicEvidence)}</div>` : ""}</div>` : `<p class="analysis-note">Opportunités et menaces : aucune piste individualisée sans indice suffisant dans le contenu accessible.</p>`}
+    ${article.analysisNotes ? `<p class="analysis-note">${escapeHtml(article.analysisNotes)}</p>` : ""}
     <div class="reliability"><div class="reliability-head"><strong>${score === null ? "Score non évalué" : `Fiabilité · ${score.toLocaleString("fr-FR")} / 10 · ${Math.round(score * 10)} %`}</strong><span class="score-label ${className}">${scoreDescription(score)}</span></div><div class="score-bar" role="img" aria-label="${score === null ? "Score à évaluer" : `${Math.round(score * 10)} pour cent`}"><div class="score-fill ${className}" style="width:${score === null ? 0 : score * 10}%"></div></div>${criteriaHtml(article)}</div>
     ${reviewForm(article)}
   </article>`;
@@ -275,7 +280,7 @@ function exportCsv() {
   const lines = [header, ...rows.map((article) => [
     ...columns.map(([, key]) => article[key]),
     scoreOf(article) ?? "",
-    isVerified(article) && scoreOf(article) !== null ? "Vérifiée" : "À vérifier"
+    isAnalyzed(article) && scoreOf(article) !== null ? "Analysée automatiquement" : "En attente d’analyse"
   ])].map((row) => row.map(csvEscape).join(";"));
   const blob = new Blob(["\ufeff" + lines.join("\r\n")], { type: "text/csv;charset=utf-8" });
   const link = document.createElement("a");

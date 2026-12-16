@@ -1,8 +1,8 @@
-name: Collecte quotidienne et publication
+name: Veille quotidienne et publication
 
 on:
   schedule:
-    - cron: "17 5 * * *"
+    - cron: "0 6,7 * * *"
   workflow_dispatch:
 
 permissions:
@@ -17,20 +17,46 @@ concurrency:
 jobs:
   collect-and-build:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
+    outputs:
+      should_run: ${{ steps.paris-time.outputs.should_run }}
     steps:
+      - name: Vérifier l’horaire de Paris
+        id: paris-time
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          elif [[ "$(TZ=Europe/Paris date +%H)" == "08" ]]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+            echo "Exécution planifiée ignorée : ce n’est pas 08 h en France."
+          fi
       - name: Récupérer le dépôt
+        if: steps.paris-time.outputs.should_run == 'true'
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
       - name: Installer Python
+        if: steps.paris-time.outputs.should_run == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Installer le lecteur RSS
+        if: steps.paris-time.outputs.should_run == 'true'
         run: python -m pip install -r requirements.txt
-      - name: Collecter les flux publics
+      - name: Collecter, extraire et analyser les articles
+        if: steps.paris-time.outputs.should_run == 'true'
+        env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_API_BASE_URL: ${{ vars.AI_API_BASE_URL }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
         run: python scripts/collect.py
       - name: Enregistrer les nouvelles données
+        if: steps.paris-time.outputs.should_run == 'true'
         run: |
           if ! git diff --quiet -- data/articles.json data/sources.json; then
             git config user.name "github-actions[bot]"
@@ -40,12 +66,14 @@ jobs:
             git push
           fi
       - name: Préparer le site statique
+        if: steps.paris-time.outputs.should_run == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: .
 
   deploy:
     needs: collect-and-build
+    if: needs.collect-and-build.outputs.should_run == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
