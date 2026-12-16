@@ -1,5 +1,5 @@
 {
-  "lastRefresh": "2026-12-16T13:45:02Z",
+  "lastRefresh": "2026-12-16T13:48:55Z",
   "feeds": [
     {
       "id": "news-norauto",
@@ -7,7 +7,7 @@
       "url": "https://news.google.com/rss/search?q=Norauto&hl=fr&gl=FR&ceid=FR:fr",
       "category": "concurrentielle",
       "status": "ok",
-      "lastChecked": "2026-12-16T13:45:02Z",
+      "lastChecked": "2026-12-16T13:48:55Z",
       "itemsFetched": 100
     },
     {
@@ -16,7 +16,7 @@
       "url": "https://news.google.com/rss/search?q=automobile+%28%C3%A9lectrique+OR+diagnostic+OR+intelligence+artificielle%29&hl=fr&gl=FR&ceid=FR:fr",
       "category": "technologique",
       "status": "ok",
-      "lastChecked": "2026-12-16T13:45:02Z",
+      "lastChecked": "2026-12-16T13:48:55Z",
       "itemsFetched": 100
     },
     {
@@ -25,7 +25,7 @@
       "url": "https://news.google.com/rss/search?q=%28Feu+Vert+OR+Midas+OR+Speedy+OR+Euromaster+OR+Roady+OR+Oscaro%29+automobile&hl=fr&gl=FR&ceid=FR:fr",
       "category": "concurrentielle",
       "status": "ok",
-      "lastChecked": "2026-12-16T13:45:02Z",
+      "lastChecked": "2026-12-16T13:48:55Z",
       "itemsFetched": 100
     },
     {
@@ -34,7 +34,7 @@
       "url": "https://news.google.com/rss/search?q=%28Norauto+OR+%22Feu+Vert%22+OR+Midas+OR+Speedy%29+%28avis+client+OR+Trustpilot+OR+satisfaction+OR+r%C3%A9putation%29&hl=fr&gl=FR&ceid=FR:fr",
       "category": "e-reputation",
       "status": "ok",
-      "lastChecked": "2026-12-16T13:45:02Z",
+      "lastChecked": "2026-12-16T13:48:55Z",
       "itemsFetched": 78
     },
     {
@@ -43,7 +43,7 @@
       "url": "https://news.google.com/rss/search?q=march%C3%A9+automobile+France+consommateur+prix+mobilit%C3%A9&hl=fr&gl=FR&ceid=FR:fr",
       "category": "commerciale",
       "status": "ok",
-      "lastChecked": "2026-12-16T13:45:02Z",
+      "lastChecked": "2026-12-16T13:48:55Z",
       "itemsFetched": 79
     }
   ],
@@ -149,5 +149,5 @@
       "type": "Témoignages clients"
     }
   ],
-  "lastSuccessfulRefresh": "2026-12-16T13:45:02Z"
+  "lastSuccessfulRefresh": "2026-12-16T13:48:55Z"
 }
