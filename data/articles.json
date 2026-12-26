@@ -1,6 +1,283 @@
 {
-  "lastSuccessfulRefresh": "2026-12-21T07:12:52Z",
+  "lastSuccessfulRefresh": "2026-12-26T07:50:13Z",
   "items": [
+    {
+      "id": "59c40a5e07f8acfa4070eb68f14163bb7f081cfc7222e47fa73bf9fa93658549",
+      "title": "AdBlue, l'additif diesel à la peur des moteurs, devient un best-sherur chez Norauto - Head Topics",
+      "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
+      "author": "",
+      "authorExpertise": "",
+      "publishedAt": "2026-12-26T04:17:00Z",
+      "consultedAt": "2026-12-26T07:50:13Z",
+      "source": "Head Topics",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd0JtZGRWNXNrVG5TSHlKbFB1VWNzM29xRGN5WDlWT1U1UHRYR0VDUi1QdjNzcmtnODFCaFJldWhoOC12QzBBX1VRTXF0MkdMek5qQ2xTbmJIN1dqaXdFSlZiSjdPSzZFVzgtOU5GNExSWDZBaFlXcG1iZGtzRzdPWGg4dDM3RXdFWlJENkc1azB5Q0ZBdU1vcFI1aDg?oc=5",
+      "category": "concurrentielle",
+      "competitors": [],
+      "potentialImpact": "Signal à comparer aux prix, services et choix de réseau de Norauto ; avantage concurrentiel non démontré par ce seul article.",
+      "opportunities": [],
+      "threats": [],
+      "assessment": {
+        "author": {
+          "score": 0.5,
+          "reason": "Aucun auteur identifiable dans le flux ou les métadonnées accessibles ; note prudente de 0,5/2 selon le barème.",
+          "evidence": ""
+        },
+        "date": {
+          "score": 2.0,
+          "reason": "Publication datée du 2026-12-26T04:17:00Z (0 jours : moins de 7 jours).",
+          "evidence": "2026-12-26T04:17:00Z"
+        },
+        "source": {
+          "score": 0.5,
+          "reason": "Head Topics est identifiable dans le flux, mais sa réputation et son indépendance ne figurent pas dans le référentiel.",
+          "evidence": "Head Topics"
+        },
+        "proposition": {
+          "score": 0.5,
+          "reason": "Le texte intégral n’est pas accessible et le résumé RSS est trop court pour contrôler les faits, chiffres ou arguments.",
+          "evidence": "Résumé RSS incomplet"
+        },
+        "intention": {
+          "score": 0.5,
+          "reason": "L’objectif éditorial et les éventuels conflits d’intérêts ne peuvent pas être établis à partir des éléments accessibles.",
+          "evidence": "Intention non déterminée"
+        }
+      },
+      "score": 4.0,
+      "verificationStatus": "analyzed",
+      "archived": false,
+      "contentAccess": "inaccessible",
+      "contentLength": 11,
+      "contentError": "Aucun texte principal exploitable trouvé dans la page.",
+      "summaryQuality": "résumé indisponible",
+      "corroboratingSources": [],
+      "analysisMethod": "rules",
+      "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée.",
+      "analysisVersion": 4,
+      "aiStatus": "not_configured"
+    },
+    {
+      "id": "6b0d239570060ffd18113551041f0923d1dc070065996e88ce8e88922c414887",
+      "title": "Cockpit numérique : au-delà des écrans, une révolution logicielle boostée par l’intelligence artificielle - Auto Infos",
+      "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
+      "author": "",
+      "authorExpertise": "",
+      "publishedAt": "2026-12-23T10:29:00Z",
+      "consultedAt": "2026-12-26T07:50:13Z",
+      "source": "Auto Infos",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPS3JYZzdiMXNrTWRWYlFpX1hGM3hQcW1ndGxUYTQzLUNmczE5cE9vU09VLXc3bnpWSXkxWWFGODNLR2lKRlNBclJMRmxSMkp2SHlnTTAwcndlOEhuS1BjRWlzUzc4c0kycy1tWW9zRndvNUlSTEpsRXR5aG52aFFrOG44alpnbzBQS1U0LUViNnhyRF9BUUlCNFZ3dGFXMUFsLTdIM245VEVBVEJGbWs2YlBsV2k0VFMxWTJ1bDBfRnEtNG55b3dTaE1DbTRjc2JpeTdFcXltRDkzWGM?oc=5",
+      "category": "technologique",
+      "competitors": [],
+      "potentialImpact": "Signal à comparer aux besoins de diagnostic, d’équipement et de digitalisation des centres ; effet opérationnel pour Norauto non établi par ce seul article.",
+      "opportunities": [],
+      "threats": [],
+      "assessment": {
+        "author": {
+          "score": 0.5,
+          "reason": "Aucun auteur identifiable dans le flux ou les métadonnées accessibles ; note prudente de 0,5/2 selon le barème.",
+          "evidence": ""
+        },
+        "date": {
+          "score": 2.0,
+          "reason": "Publication datée du 2026-12-23T10:29:00Z (2 jours : moins de 7 jours).",
+          "evidence": "2026-12-23T10:29:00Z"
+        },
+        "source": {
+          "score": 1.5,
+          "reason": "Auto Infos est un média professionnel/spécialisé répertorié. L’article et ses éventuels intérêts restent à examiner.",
+          "evidence": "Auto Infos"
+        },
+        "proposition": {
+          "score": 0.5,
+          "reason": "Le texte intégral n’est pas accessible et le résumé RSS est trop court pour contrôler les faits, chiffres ou arguments.",
+          "evidence": "Résumé RSS incomplet"
+        },
+        "intention": {
+          "score": 0.5,
+          "reason": "L’objectif éditorial et les éventuels conflits d’intérêts ne peuvent pas être établis à partir des éléments accessibles.",
+          "evidence": "Intention non déterminée"
+        }
+      },
+      "score": 5.0,
+      "verificationStatus": "analyzed",
+      "archived": false,
+      "contentAccess": "inaccessible",
+      "contentLength": 11,
+      "contentError": "Aucun texte principal exploitable trouvé dans la page.",
+      "summaryQuality": "résumé indisponible",
+      "corroboratingSources": [],
+      "analysisMethod": "rules",
+      "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée.",
+      "analysisVersion": 4,
+      "aiStatus": "not_configured"
+    },
+    {
+      "id": "ce37173fa3d8d9a11d5800eae50cfd6cf674a2c15478d02d0efb5f629c920443",
+      "title": "GM déploie son nouvel assistant IA dans le Cadillac Lyriq 2027 - L'Annuel de l'automobile",
+      "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
+      "author": "",
+      "authorExpertise": "",
+      "publishedAt": "2026-12-23T06:46:43Z",
+      "consultedAt": "2026-12-26T07:50:13Z",
+      "source": "L'Annuel de l'automobile",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTlF0NVVNbEZkZUhFQXQzNFhKc2w4ZGlVUDlGb3gtT0NDLXRDY2U5RkhsT3dfbHBTMVppMHc1ZXdvYlhBOGVTV1h0NmNKeUp5M2w5d1hOcVhhT0dha1dBczRlN0NrUTBLRFY0SXU3U1djLU5JeTZfcEdWVGJscFQ1dTFhVjJOZ3hGQ3hTMlpn?oc=5",
+      "category": "technologique",
+      "competitors": [],
+      "potentialImpact": "Signal à comparer aux besoins de diagnostic, d’équipement et de digitalisation des centres ; effet opérationnel pour Norauto non établi par ce seul article.",
+      "opportunities": [],
+      "threats": [],
+      "assessment": {
+        "author": {
+          "score": 0.5,
+          "reason": "Aucun auteur identifiable dans le flux ou les métadonnées accessibles ; note prudente de 0,5/2 selon le barème.",
+          "evidence": ""
+        },
+        "date": {
+          "score": 2.0,
+          "reason": "Publication datée du 2026-12-23T06:46:43Z (3 jours : moins de 7 jours).",
+          "evidence": "2026-12-23T06:46:43Z"
+        },
+        "source": {
+          "score": 0.5,
+          "reason": "L'Annuel de l'automobile est identifiable dans le flux, mais sa réputation et son indépendance ne figurent pas dans le référentiel.",
+          "evidence": "L'Annuel de l'automobile"
+        },
+        "proposition": {
+          "score": 0.5,
+          "reason": "Le texte intégral n’est pas accessible et le résumé RSS est trop court pour contrôler les faits, chiffres ou arguments.",
+          "evidence": "Résumé RSS incomplet"
+        },
+        "intention": {
+          "score": 0.5,
+          "reason": "L’objectif éditorial et les éventuels conflits d’intérêts ne peuvent pas être établis à partir des éléments accessibles.",
+          "evidence": "Intention non déterminée"
+        }
+      },
+      "score": 4.0,
+      "verificationStatus": "analyzed",
+      "archived": false,
+      "contentAccess": "inaccessible",
+      "contentLength": 11,
+      "contentError": "Aucun texte principal exploitable trouvé dans la page.",
+      "summaryQuality": "résumé indisponible",
+      "corroboratingSources": [],
+      "analysisMethod": "rules",
+      "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée.",
+      "analysisVersion": 4,
+      "aiStatus": "not_configured"
+    },
+    {
+      "id": "46e64cd81bd71dcadc8b63fd02b76048ac3b3eea896472b2a2e798d413552250",
+      "title": "Sixt mise sur l’intelligence artificielle pour sa nouvelle campagne de Noël - Auto Infos",
+      "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
+      "author": "",
+      "authorExpertise": "",
+      "publishedAt": "2026-12-22T08:40:00Z",
+      "consultedAt": "2026-12-26T07:50:13Z",
+      "source": "Auto Infos",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRkNPaWZyQ2w4UFNPSWFaU19Vd0FsZVl6X3huZERUOWJjN0NFS3plYkEwZTNhcWp5eEZRVGxvd2VQSS1SSHIzeUNZRk1zNHpjdktVTUtqM3FQOUxJaURJSEtrWnI0aWt6QmVZeUpRQlF2Y3lhSmVmc1NkSFlkSTZDalhBcTFnbUlnNGdscWpZREhQcjN2TzVtV0R1eVRwZURDaWxReDdpaDRkSUJFNm5hcWpuTHJ4dmc?oc=5",
+      "category": "technologique",
+      "competitors": [],
+      "potentialImpact": "Signal à comparer aux besoins de diagnostic, d’équipement et de digitalisation des centres ; effet opérationnel pour Norauto non établi par ce seul article.",
+      "opportunities": [],
+      "threats": [],
+      "assessment": {
+        "author": {
+          "score": 0.5,
+          "reason": "Aucun auteur identifiable dans le flux ou les métadonnées accessibles ; note prudente de 0,5/2 selon le barème.",
+          "evidence": ""
+        },
+        "date": {
+          "score": 2.0,
+          "reason": "Publication datée du 2026-12-22T08:40:00Z (3 jours : moins de 7 jours).",
+          "evidence": "2026-12-22T08:40:00Z"
+        },
+        "source": {
+          "score": 1.5,
+          "reason": "Auto Infos est un média professionnel/spécialisé répertorié. L’article et ses éventuels intérêts restent à examiner.",
+          "evidence": "Auto Infos"
+        },
+        "proposition": {
+          "score": 0.5,
+          "reason": "Le texte intégral n’est pas accessible et le résumé RSS est trop court pour contrôler les faits, chiffres ou arguments.",
+          "evidence": "Résumé RSS incomplet"
+        },
+        "intention": {
+          "score": 0.5,
+          "reason": "L’objectif éditorial et les éventuels conflits d’intérêts ne peuvent pas être établis à partir des éléments accessibles.",
+          "evidence": "Intention non déterminée"
+        }
+      },
+      "score": 5.0,
+      "verificationStatus": "analyzed",
+      "archived": false,
+      "contentAccess": "inaccessible",
+      "contentLength": 11,
+      "contentError": "Aucun texte principal exploitable trouvé dans la page.",
+      "summaryQuality": "résumé indisponible",
+      "corroboratingSources": [],
+      "analysisMethod": "rules",
+      "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée.",
+      "analysisVersion": 4,
+      "aiStatus": "not_configured"
+    },
+    {
+      "id": "405b0e5e9d7990f62990976823249c9a8c7a0c174f2678c0463f255fe213e50a",
+      "title": "Trois voitures prennent feu dans un garage Euromaster près de Toulouse, sept salariés affectés dans un autre centre - ladepeche.fr",
+      "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
+      "author": "",
+      "authorExpertise": "",
+      "publishedAt": "2026-12-21T11:41:00Z",
+      "consultedAt": "2026-12-26T07:50:13Z",
+      "source": "ladepeche.fr",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVm4tNGNpT3dwWlAzZkdqZ0JuM2FBU1k5TER5QlRjWVdreFg1WktVcHFDQ2lMNno1ekhjbEYtay13UzIwdGl5SGZTak5FaEpTRTRLdHB3NVBZckV3YTIxRU9qZVhmY19mTVlLYlc2dF9aVmZmLUhnamdaQmZXYXpXd29xRFQyM2FSOWtObjVEa0JrTFJiMTJNOFNsaWQ2bmRFWi1QM1luWGI0Z2U2MURkR0pOR093UWY4N2VvZ1NJS2x1eURUWlJRS3c3cVJKMHIwWVBtclk5eU55X0lRLUdsYzF2ZDlwdy1HbEZF?oc=5",
+      "category": "concurrentielle",
+      "competitors": [
+        "Euromaster"
+      ],
+      "potentialImpact": "Signal à comparer aux prix, services et choix de réseau de Norauto ; avantage concurrentiel non démontré par ce seul article.",
+      "opportunities": [],
+      "threats": [],
+      "assessment": {
+        "author": {
+          "score": 0.5,
+          "reason": "Aucun auteur identifiable dans le flux ou les métadonnées accessibles ; note prudente de 0,5/2 selon le barème.",
+          "evidence": ""
+        },
+        "date": {
+          "score": 2.0,
+          "reason": "Publication datée du 2026-12-21T11:41:00Z (4 jours : moins de 7 jours).",
+          "evidence": "2026-12-21T11:41:00Z"
+        },
+        "source": {
+          "score": 0.5,
+          "reason": "ladepeche.fr est identifiable dans le flux, mais sa réputation et son indépendance ne figurent pas dans le référentiel.",
+          "evidence": "ladepeche.fr"
+        },
+        "proposition": {
+          "score": 0.5,
+          "reason": "Le texte intégral n’est pas accessible et le résumé RSS est trop court pour contrôler les faits, chiffres ou arguments.",
+          "evidence": "Résumé RSS incomplet"
+        },
+        "intention": {
+          "score": 0.5,
+          "reason": "L’objectif éditorial et les éventuels conflits d’intérêts ne peuvent pas être établis à partir des éléments accessibles.",
+          "evidence": "Intention non déterminée"
+        }
+      },
+      "score": 4.0,
+      "verificationStatus": "analyzed",
+      "archived": false,
+      "contentAccess": "inaccessible",
+      "contentLength": 11,
+      "contentError": "Aucun texte principal exploitable trouvé dans la page.",
+      "summaryQuality": "résumé indisponible",
+      "corroboratingSources": [],
+      "analysisMethod": "rules",
+      "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée.",
+      "analysisVersion": 4,
+      "aiStatus": "not_configured"
+    },
     {
       "id": "a61410ee0889631c2b6eb20c51fe9c29df4d9a322c3167b52991881c6e84e8d5",
       "title": "Comment l’intelligence artificielle permet aux constructeurs automobiles de tester leurs voitures avant même de les fabriquer - MotorsActu",
@@ -1047,6 +1324,61 @@
       "contentAccess": "inaccessible",
       "contentLength": 0,
       "contentError": "HTTP Error 429: Too Many Requests",
+      "summaryQuality": "résumé indisponible",
+      "corroboratingSources": [],
+      "analysisMethod": "rules",
+      "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée.",
+      "analysisVersion": 4,
+      "aiStatus": "not_configured"
+    },
+    {
+      "id": "4feee0c0ea4584f63faa5040370b461b7c6b9607f4d29e1819e0e652d9b6a0ad",
+      "title": "Taille, part et analyse mondiale du marché des véhicules électriques, 2034 - Fortune Business Insights",
+      "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
+      "author": "",
+      "authorExpertise": "",
+      "publishedAt": "2026-12-07T08:00:00Z",
+      "consultedAt": "2026-12-26T07:50:13Z",
+      "source": "Fortune Business Insights",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX3NMVG5IVUNyanFjUjZRVFhPWi1mOUNkRUNRcS1jUjVULS1MaHFhM0wwYV90T1NPY2RNX25aRW14cVJGSmdpMXVxOWUxaFd3WER3VlZrbUdPa0pLLWQ5MTFWVHNSNGg2ejdwMWRyZGhZRVJxX2UzUTlCQ3FYN1RmRE5udWxLdmZEWENzbXF5UnIzUEIt?oc=5",
+      "category": "technologique",
+      "competitors": [],
+      "potentialImpact": "Signal à comparer aux besoins de diagnostic, d’équipement et de digitalisation des centres ; effet opérationnel pour Norauto non établi par ce seul article.",
+      "opportunities": [],
+      "threats": [],
+      "assessment": {
+        "author": {
+          "score": 0.5,
+          "reason": "Aucun auteur identifiable dans le flux ou les métadonnées accessibles ; note prudente de 0,5/2 selon le barème.",
+          "evidence": ""
+        },
+        "date": {
+          "score": 1.5,
+          "reason": "Publication datée du 2026-12-07T08:00:00Z (18 jours : 7 à 30 jours).",
+          "evidence": "2026-12-07T08:00:00Z"
+        },
+        "source": {
+          "score": 0.5,
+          "reason": "Fortune Business Insights est identifiable dans le flux, mais sa réputation et son indépendance ne figurent pas dans le référentiel.",
+          "evidence": "Fortune Business Insights"
+        },
+        "proposition": {
+          "score": 0.5,
+          "reason": "Le texte intégral n’est pas accessible et le résumé RSS est trop court pour contrôler les faits, chiffres ou arguments.",
+          "evidence": "Résumé RSS incomplet"
+        },
+        "intention": {
+          "score": 0.5,
+          "reason": "L’objectif éditorial et les éventuels conflits d’intérêts ne peuvent pas être établis à partir des éléments accessibles.",
+          "evidence": "Intention non déterminée"
+        }
+      },
+      "score": 3.5,
+      "verificationStatus": "analyzed",
+      "archived": false,
+      "contentAccess": "inaccessible",
+      "contentLength": 11,
+      "contentError": "Aucun texte principal exploitable trouvé dans la page.",
       "summaryQuality": "résumé indisponible",
       "corroboratingSources": [],
       "analysisMethod": "rules",
@@ -2343,6 +2675,61 @@
       "aiStatus": "not_configured"
     },
     {
+      "id": "ee79e9760a0ac716f34e91e65b2bb2d91f17fbd23a008eb3175c831838e9792c",
+      "title": "IA : La bataille fait rage pour accompagner les concessionnaires automobiles - L'argus",
+      "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
+      "author": "",
+      "authorExpertise": "",
+      "publishedAt": "2026-11-25T08:00:00Z",
+      "consultedAt": "2026-12-26T07:50:13Z",
+      "source": "L'argus",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWHlJOFVnc01RLUdpU2V6SXl6ZUVvZUdvMFVaOUpUd2VvdjlPS0ZsVnNKRWhYelJmSlBlS3lqRVVGRFRsQWl5cF8tYnpQSG8wd3pVcGlTRm92b2ZLalRaR1BKaFpYbzNDQXp2aWFVWUlNUl9MMGIzQ1hKNnlwUHdwSkRDQ0ljOXBzYjdCSGxVS0lXdk9RVk12VUlPek1QYmxYS0s5cjdVTFpSbXJpcVFiVFEtRlhQZlliSndDTGFENjFFanR6aEhIQzZTVG50STZIVXc?oc=5",
+      "category": "technologique",
+      "competitors": [],
+      "potentialImpact": "Signal à comparer aux besoins de diagnostic, d’équipement et de digitalisation des centres ; effet opérationnel pour Norauto non établi par ce seul article.",
+      "opportunities": [],
+      "threats": [],
+      "assessment": {
+        "author": {
+          "score": 0.5,
+          "reason": "Aucun auteur identifiable dans le flux ou les métadonnées accessibles ; note prudente de 0,5/2 selon le barème.",
+          "evidence": ""
+        },
+        "date": {
+          "score": 1.5,
+          "reason": "Publication datée du 2026-11-25T08:00:00Z (30 jours : 7 à 30 jours).",
+          "evidence": "2026-11-25T08:00:00Z"
+        },
+        "source": {
+          "score": 1.5,
+          "reason": "L'argus est un média professionnel/spécialisé répertorié. L’article et ses éventuels intérêts restent à examiner.",
+          "evidence": "L'argus"
+        },
+        "proposition": {
+          "score": 0.5,
+          "reason": "Le texte intégral n’est pas accessible et le résumé RSS est trop court pour contrôler les faits, chiffres ou arguments.",
+          "evidence": "Résumé RSS incomplet"
+        },
+        "intention": {
+          "score": 0.5,
+          "reason": "L’objectif éditorial et les éventuels conflits d’intérêts ne peuvent pas être établis à partir des éléments accessibles.",
+          "evidence": "Intention non déterminée"
+        }
+      },
+      "score": 4.5,
+      "verificationStatus": "analyzed",
+      "archived": false,
+      "contentAccess": "inaccessible",
+      "contentLength": 11,
+      "contentError": "Aucun texte principal exploitable trouvé dans la page.",
+      "summaryQuality": "résumé indisponible",
+      "corroboratingSources": [],
+      "analysisMethod": "rules",
+      "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée.",
+      "analysisVersion": 4,
+      "aiStatus": "not_configured"
+    },
+    {
       "id": "d915dd3e04065585cb4b3f918fd347ba28066d606cfa48b4e46aa000a4dde5f2",
       "title": "Entretien, pneus : Norauto offre 15 € de remise par 100 € d'achats pour le Black Friday - L'Équipe",
       "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
@@ -2881,61 +3268,6 @@
           "score": 0.5,
           "reason": "BFM est identifiable dans le flux, mais sa réputation et son indépendance ne figurent pas dans le référentiel.",
           "evidence": "BFM"
-        },
-        "proposition": {
-          "score": 0.5,
-          "reason": "Le texte intégral n’est pas accessible et le résumé RSS est trop court pour contrôler les faits, chiffres ou arguments.",
-          "evidence": "Résumé RSS incomplet"
-        },
-        "intention": {
-          "score": 0.5,
-          "reason": "L’objectif éditorial et les éventuels conflits d’intérêts ne peuvent pas être établis à partir des éléments accessibles.",
-          "evidence": "Intention non déterminée"
-        }
-      },
-      "score": 3.5,
-      "verificationStatus": "analyzed",
-      "archived": false,
-      "contentAccess": "inaccessible",
-      "contentLength": 11,
-      "contentError": "Aucun texte principal exploitable trouvé dans la page.",
-      "summaryQuality": "résumé indisponible",
-      "corroboratingSources": [],
-      "analysisMethod": "rules",
-      "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée.",
-      "analysisVersion": 4,
-      "aiStatus": "not_configured"
-    },
-    {
-      "id": "4feee0c0ea4584f63faa5040370b461b7c6b9607f4d29e1819e0e652d9b6a0ad",
-      "title": "Taille, part et analyse mondiale du marché des véhicules électriques, 2034 - Fortune Business Insights",
-      "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
-      "author": "",
-      "authorExpertise": "",
-      "publishedAt": "2026-11-23T08:00:00Z",
-      "consultedAt": "2026-12-21T07:12:52Z",
-      "source": "Fortune Business Insights",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX3NMVG5IVUNyanFjUjZRVFhPWi1mOUNkRUNRcS1jUjVULS1MaHFhM0wwYV90T1NPY2RNX25aRW14cVJGSmdpMXVxOWUxaFd3WER3VlZrbUdPa0pLLWQ5MTFWVHNSNGg2ejdwMWRyZGhZRVJxX2UzUTlCQ3FYN1RmRE5udWxLdmZEWENzbXF5UnIzUEIt?oc=5",
-      "category": "technologique",
-      "competitors": [],
-      "potentialImpact": "Signal à comparer aux besoins de diagnostic, d’équipement et de digitalisation des centres ; effet opérationnel pour Norauto non établi par ce seul article.",
-      "opportunities": [],
-      "threats": [],
-      "assessment": {
-        "author": {
-          "score": 0.5,
-          "reason": "Aucun auteur identifiable dans le flux ou les métadonnées accessibles ; note prudente de 0,5/2 selon le barème.",
-          "evidence": ""
-        },
-        "date": {
-          "score": 1.5,
-          "reason": "Publication datée du 2026-11-23T08:00:00Z (27 jours : 7 à 30 jours).",
-          "evidence": "2026-11-23T08:00:00Z"
-        },
-        "source": {
-          "score": 0.5,
-          "reason": "Fortune Business Insights est identifiable dans le flux, mais sa réputation et son indépendance ne figurent pas dans le référentiel.",
-          "evidence": "Fortune Business Insights"
         },
         "proposition": {
           "score": 0.5,
@@ -4119,6 +4451,61 @@
       "aiStatus": "not_configured"
     },
     {
+      "id": "42c304628b11629607462ecddd8948d846ebdcdf3e6e24b74be27fbdb87b79d4",
+      "title": "Voitures électriques : 41,5 % du marché français en octobre 2026, un record - Netz Trends",
+      "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
+      "author": "",
+      "authorExpertise": "",
+      "publishedAt": "2026-11-06T14:00:10Z",
+      "consultedAt": "2026-12-26T07:50:13Z",
+      "source": "Netz Trends",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQzN0QjZtOFpFTmFXLUZXVjNwR1NrZlF1REJwd3lSbk9McGxyS3ZuNDl4TlpRTEVmNXh1RGdkaDBwU3dMbExnV2VJRzVlWThBVkNnTVFiazI4Vm9HS05Od2E1dm54QjkzRzFWajMzRmt5c2xPdHN5TzhOWWQxc0Jqa2ZYdVlOSjZaOTdrc3ln?oc=5",
+      "category": "technologique",
+      "competitors": [],
+      "potentialImpact": "Signal à comparer aux besoins de diagnostic, d’équipement et de digitalisation des centres ; effet opérationnel pour Norauto non établi par ce seul article.",
+      "opportunities": [],
+      "threats": [],
+      "assessment": {
+        "author": {
+          "score": 0.5,
+          "reason": "Aucun auteur identifiable dans le flux ou les métadonnées accessibles ; note prudente de 0,5/2 selon le barème.",
+          "evidence": ""
+        },
+        "date": {
+          "score": 1.0,
+          "reason": "Publication datée du 2026-11-06T14:00:10Z (49 jours : 31 à 90 jours).",
+          "evidence": "2026-11-06T14:00:10Z"
+        },
+        "source": {
+          "score": 0.5,
+          "reason": "Netz Trends est identifiable dans le flux, mais sa réputation et son indépendance ne figurent pas dans le référentiel.",
+          "evidence": "Netz Trends"
+        },
+        "proposition": {
+          "score": 0.5,
+          "reason": "Le texte intégral n’est pas accessible et le résumé RSS est trop court pour contrôler les faits, chiffres ou arguments.",
+          "evidence": "Résumé RSS incomplet"
+        },
+        "intention": {
+          "score": 0.5,
+          "reason": "L’objectif éditorial et les éventuels conflits d’intérêts ne peuvent pas être établis à partir des éléments accessibles.",
+          "evidence": "Intention non déterminée"
+        }
+      },
+      "score": 3.0,
+      "verificationStatus": "analyzed",
+      "archived": false,
+      "contentAccess": "inaccessible",
+      "contentLength": 11,
+      "contentError": "Aucun texte principal exploitable trouvé dans la page.",
+      "summaryQuality": "résumé indisponible",
+      "corroboratingSources": [],
+      "analysisMethod": "rules",
+      "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée.",
+      "analysisVersion": 4,
+      "aiStatus": "not_configured"
+    },
+    {
       "id": "29976ea3c5853fb2620c717cab1b63662e31b3cf4b00b46b2795a88bd3cbe204",
       "title": "Intelligence artificielle - L'aventure de Sandra.AI, agent conversationnel pour l'automobile, s'arrête - Auto Infos",
       "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original n’a pas pu être récupéré ; consulter le lien source.",
@@ -4225,6 +4612,61 @@
       "corroboratingSources": [],
       "analysisMethod": "rules",
       "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée. La page renvoyait une description générique de l’agrégateur, non le résumé de l’article.",
+      "analysisVersion": 4,
+      "aiStatus": "not_configured"
+    },
+    {
+      "id": "84e8bcacc28adfe8aa7b247623665b38c31f23c37257493c69cacb8c3663af2a",
+      "title": "Achat automobile : un consommateur sur quatre magasine avec l’intelligence artificielle - AutoMédia",
+      "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
+      "author": "",
+      "authorExpertise": "",
+      "publishedAt": "2026-11-05T08:00:00Z",
+      "consultedAt": "2026-12-26T07:50:13Z",
+      "source": "AutoMédia",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeTF2MGRoa1hPMFdaNlFFclJmSWo2Y2FXZHBLU3plN3ZmNjl2cDFZMllOc2U4ZllSdDRuUE9xdlh2SzlrVDh2ZFBWRy1lNFZIcjRVb05jdXdEMHlkWGtkbDBzYTFEWW9WUWplQ1ExbmpmVFQtX3Z1UFhpN2JySm9ieEZrNzB4bkVra3BUWU5oWG9pV1pmTENLaDJ0ZUpNOUw1VXM1X0JiVllNYWc2TEhB?oc=5",
+      "category": "technologique",
+      "competitors": [],
+      "potentialImpact": "Signal à comparer aux besoins de diagnostic, d’équipement et de digitalisation des centres ; effet opérationnel pour Norauto non établi par ce seul article.",
+      "opportunities": [],
+      "threats": [],
+      "assessment": {
+        "author": {
+          "score": 0.5,
+          "reason": "Aucun auteur identifiable dans le flux ou les métadonnées accessibles ; note prudente de 0,5/2 selon le barème.",
+          "evidence": ""
+        },
+        "date": {
+          "score": 1.0,
+          "reason": "Publication datée du 2026-11-05T08:00:00Z (50 jours : 31 à 90 jours).",
+          "evidence": "2026-11-05T08:00:00Z"
+        },
+        "source": {
+          "score": 0.5,
+          "reason": "AutoMédia est identifiable dans le flux, mais sa réputation et son indépendance ne figurent pas dans le référentiel.",
+          "evidence": "AutoMédia"
+        },
+        "proposition": {
+          "score": 0.5,
+          "reason": "Le texte intégral n’est pas accessible et le résumé RSS est trop court pour contrôler les faits, chiffres ou arguments.",
+          "evidence": "Résumé RSS incomplet"
+        },
+        "intention": {
+          "score": 0.5,
+          "reason": "L’objectif éditorial et les éventuels conflits d’intérêts ne peuvent pas être établis à partir des éléments accessibles.",
+          "evidence": "Intention non déterminée"
+        }
+      },
+      "score": 3.0,
+      "verificationStatus": "analyzed",
+      "archived": false,
+      "contentAccess": "inaccessible",
+      "contentLength": 11,
+      "contentError": "Aucun texte principal exploitable trouvé dans la page.",
+      "summaryQuality": "résumé indisponible",
+      "corroboratingSources": [],
+      "analysisMethod": "rules",
+      "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée.",
       "analysisVersion": 4,
       "aiStatus": "not_configured"
     },
@@ -5845,15 +6287,15 @@
       "aiStatus": "not_configured"
     },
     {
-      "id": "d00b6a3eb02f8055dff29efe103b3621cb94b7fdd71ba0d03b7b42cfba5b4d08",
-      "title": "\"Le critère du prix écrase tout\" : au Mondial de l'auto, les voitures électriques chinoises roulent sur la concurrence - La République du Centre",
+      "id": "e54778c409d72a4bc066a8b54f95716d75ada502b3503748d80370f0d78cfc17",
+      "title": "IA : Davantages lance une formation destinée aux auto-écoles - PermisMag",
       "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
       "author": "",
       "authorExpertise": "",
       "publishedAt": "2026-10-15T07:00:00Z",
-      "consultedAt": "2026-12-21T07:12:52Z",
-      "source": "La République du Centre",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZ2MxMXZRYmRyTGRUa2xxcGdMWUF1S3VoSE0tdmUyc0dwYkpScEdJT21BR0pFSk15VW54enNwaXJyLVJpZUFSek9fdWh1ajFaV1ZGU1pOdlVOX2lXSjBSMUNpLUJfb3A4RDlrcXF6NjI0UTJkWVdmTUhGNmg3U3dvSTMxQ0tqSVY5OHlJMjg5U0JCV1BNSzdkQ09LT240b0o0dDVrX3BCRnB3NVF1UzM1Qk1UUVJwQXl3MFVoZFdoOFJFdmk5T2g1d2pNRy1wZXJGTGtpMDgzZ2YwZVZ1QWZrYlVfa1BSMGJLaC1USGRubktzcFdCbG8xblhScw?oc=5",
+      "consultedAt": "2026-12-26T07:50:13Z",
+      "source": "PermisMag",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZEdjWkNxU0lzR21uS29YSG1VczZyM2ZNTTFDYkNpT0xxNk5hWjYtaFNRX185bk4wUjdjdTZkWktsWGNHNkFMc3lmb0d4MWF6NHRXNGpqUTYzVzJNNzhGbmEwblRXdUJPMDV2bFlrUGx6UGNnR28yUklROTcyVnIzNFd3czdvZ09qOHduaDB3?oc=5",
       "category": "technologique",
       "competitors": [],
       "potentialImpact": "Signal à comparer aux besoins de diagnostic, d’équipement et de digitalisation des centres ; effet opérationnel pour Norauto non établi par ce seul article.",
@@ -5867,13 +6309,13 @@
         },
         "date": {
           "score": 1.0,
-          "reason": "Publication datée du 2026-10-15T07:00:00Z (67 jours : 31 à 90 jours).",
+          "reason": "Publication datée du 2026-10-15T07:00:00Z (72 jours : 31 à 90 jours).",
           "evidence": "2026-10-15T07:00:00Z"
         },
         "source": {
           "score": 0.5,
-          "reason": "La République du Centre est identifiable dans le flux, mais sa réputation et son indépendance ne figurent pas dans le référentiel.",
-          "evidence": "La République du Centre"
+          "reason": "PermisMag est identifiable dans le flux, mais sa réputation et son indépendance ne figurent pas dans le référentiel.",
+          "evidence": "PermisMag"
         },
         "proposition": {
           "score": 0.5,
@@ -6429,6 +6871,61 @@
           "score": 0.5,
           "reason": "Sport Auto est identifiable dans le flux, mais sa réputation et son indépendance ne figurent pas dans le référentiel.",
           "evidence": "Sport Auto"
+        },
+        "proposition": {
+          "score": 0.5,
+          "reason": "Le texte intégral n’est pas accessible et le résumé RSS est trop court pour contrôler les faits, chiffres ou arguments.",
+          "evidence": "Résumé RSS incomplet"
+        },
+        "intention": {
+          "score": 0.5,
+          "reason": "L’objectif éditorial et les éventuels conflits d’intérêts ne peuvent pas être établis à partir des éléments accessibles.",
+          "evidence": "Intention non déterminée"
+        }
+      },
+      "score": 3.0,
+      "verificationStatus": "analyzed",
+      "archived": false,
+      "contentAccess": "inaccessible",
+      "contentLength": 11,
+      "contentError": "Aucun texte principal exploitable trouvé dans la page.",
+      "summaryQuality": "résumé indisponible",
+      "corroboratingSources": [],
+      "analysisMethod": "rules",
+      "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée.",
+      "analysisVersion": 4,
+      "aiStatus": "not_configured"
+    },
+    {
+      "id": "e78d43823d2728238dee204b88e16d65f25f04d96a0161574094979977f100dd",
+      "title": "Les automobilistes sont unanimes : ce kit indispensable à avoir dans sa voiture ne coûte que 9,99 € chez Norauto - Le Figaro",
+      "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
+      "author": "",
+      "authorExpertise": "",
+      "publishedAt": "2026-10-11T07:00:00Z",
+      "consultedAt": "2026-12-26T07:50:13Z",
+      "source": "Le Figaro",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSDFZaE9yRzhaRGk2enFHS3ZFVl9QUWpIb3VHNEtoY2toUEJZdTc0ZWducTJCTEdPM3RQSjhsTkdQVncwQjV4Z2R3NDhaR2M0S3pRLXlhTmtRRHhZOVRUSlZhNDlkZkFhUlNLcFFqX2dSd0tvdlVKNnN6b192WDhBNDFwZXNyR0NxLW9UemViMkV5cE9NcTNlRUYwdW53bzlQdXd2eGo0Q1BDQjhVZHA4alRaTDg5Y05GelNfczBIazhFNUNOYVdxRFZ2VzhmR0o0VEc1TmVYanRUMXhVa1h2SU5hNHlTQlU?oc=5",
+      "category": "concurrentielle",
+      "competitors": [],
+      "potentialImpact": "Signal à comparer aux prix, services et choix de réseau de Norauto ; avantage concurrentiel non démontré par ce seul article.",
+      "opportunities": [],
+      "threats": [],
+      "assessment": {
+        "author": {
+          "score": 0.5,
+          "reason": "Aucun auteur identifiable dans le flux ou les métadonnées accessibles ; note prudente de 0,5/2 selon le barème.",
+          "evidence": ""
+        },
+        "date": {
+          "score": 1.0,
+          "reason": "Publication datée du 2026-10-11T07:00:00Z (76 jours : 31 à 90 jours).",
+          "evidence": "2026-10-11T07:00:00Z"
+        },
+        "source": {
+          "score": 0.5,
+          "reason": "Le Figaro est identifiable dans le flux, mais sa réputation et son indépendance ne figurent pas dans le référentiel.",
+          "evidence": "Le Figaro"
         },
         "proposition": {
           "score": 0.5,
@@ -7383,7 +7880,7 @@
       },
       "score": 3.0,
       "verificationStatus": "analyzed",
-      "archived": false,
+      "archived": true,
       "contentAccess": "inaccessible",
       "contentLength": 11,
       "contentError": "La page accessible ne contient pas le texte exploitable de la publication.",
@@ -7438,7 +7935,7 @@
       },
       "score": 4.0,
       "verificationStatus": "analyzed",
-      "archived": false,
+      "archived": true,
       "contentAccess": "inaccessible",
       "contentLength": 11,
       "contentError": "La page accessible ne contient pas le texte exploitable de la publication.",
@@ -11926,61 +12423,6 @@
       "aiStatus": "not_configured"
     },
     {
-      "id": "e97172a11c2753005ca535688788d5ed3e79913f1541bb0c5d3da65599f39198",
-      "title": "L’instabilité réglementaire et le prix contrarient l’adoption des voitures électriques - L'argus",
-      "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
-      "author": "",
-      "authorExpertise": "",
-      "publishedAt": "2026-02-20T08:00:00Z",
-      "consultedAt": "2026-12-21T07:12:52Z",
-      "source": "L'argus",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVmhNRVJmNzlrNnhhQlY1TmQ0dEV1U3NUN3ZZQXM5TF81WENHYTNlZ1FQTlhBZHUza2RBNVpWSW5SSWlJLVVKQThrMWRJMFV1aWV0SGJJeGlIa1l0cVB2VzdZSFNxMjhmd2Jacmc2UGNsX2sycTNhMEhfUVZkQ1ZfWG1uVWk2eENuUUxxTEd1RThMa1VOSzFIZm5FTWo4NTdrTkV2c0QyWHJUa0l5S1BVMlpsUEgyYUQtS25aNkpHOHVUSFFlVl9tTUYzc3ByYjRELXlKeVJrcnZQSmRiMUp2Rzl3?oc=5",
-      "category": "technologique",
-      "competitors": [],
-      "potentialImpact": "Signal à comparer aux besoins de diagnostic, d’équipement et de digitalisation des centres ; effet opérationnel pour Norauto non établi par ce seul article.",
-      "opportunities": [],
-      "threats": [],
-      "assessment": {
-        "author": {
-          "score": 0.5,
-          "reason": "Aucun auteur identifiable dans le flux ou les métadonnées accessibles ; note prudente de 0,5/2 selon le barème.",
-          "evidence": ""
-        },
-        "date": {
-          "score": 0.5,
-          "reason": "Publication datée du 2026-02-20T08:00:00Z (303 jours : plus de 90 jours).",
-          "evidence": "2026-02-20T08:00:00Z"
-        },
-        "source": {
-          "score": 1.5,
-          "reason": "L'argus est un média professionnel/spécialisé répertorié. L’article et ses éventuels intérêts restent à examiner.",
-          "evidence": "L'argus"
-        },
-        "proposition": {
-          "score": 0.5,
-          "reason": "Le texte intégral n’est pas accessible et le résumé RSS est trop court pour contrôler les faits, chiffres ou arguments.",
-          "evidence": "Résumé RSS incomplet"
-        },
-        "intention": {
-          "score": 0.5,
-          "reason": "L’objectif éditorial et les éventuels conflits d’intérêts ne peuvent pas être établis à partir des éléments accessibles.",
-          "evidence": "Intention non déterminée"
-        }
-      },
-      "score": 3.5,
-      "verificationStatus": "analyzed",
-      "archived": true,
-      "contentAccess": "inaccessible",
-      "contentLength": 11,
-      "contentError": "Aucun texte principal exploitable trouvé dans la page.",
-      "summaryQuality": "résumé indisponible",
-      "corroboratingSources": [],
-      "analysisMethod": "rules",
-      "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée.",
-      "analysisVersion": 4,
-      "aiStatus": "not_configured"
-    },
-    {
       "id": "d2dd0ca7bc8a4598672d2251abf3d8dd967d318778c4c82e5c7bd297a45cbdef",
       "title": "Garmin et Norauto s'associent ? Cette dashcam notée 5/5 fait le bonheur des automobilistes - BFM",
       "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
@@ -12097,7 +12539,7 @@
       "author": "",
       "authorExpertise": "",
       "publishedAt": "2026-02-12T08:00:00Z",
-      "consultedAt": "2026-12-21T07:12:52Z",
+      "consultedAt": "2026-12-26T07:50:13Z",
       "source": "TF1 Info",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaTZTZ1FpRmtCdUFIZGhIOEM0b2V0TFBtUU9wNGtnN3JoMzFCVDBncTNETFF6eGZvdlJFZUw5NkNLbGRtZUhlcDhFenYxRFZpMUE1OERheXpScTQtY3dkeExtamJjaFMyU2Q2NXFnaHpkLVJFLWNpZlpIajQxS045R19nb1V1WVRaam1WcTRaUnh2UFN0cEQ2ZXNXbGdVS09BNmJXcGNpUzJfZ2trVHY2RDI1Z3BmRnM5U1o4ZF9RdmJsM2wtNG1nbGdja2Frd0cxV21mTEl1VUk1ejJrYVFN?oc=5",
       "category": "technologique",
@@ -12113,7 +12555,7 @@
         },
         "date": {
           "score": 0.5,
-          "reason": "Publication datée du 2026-02-12T08:00:00Z (311 jours : plus de 90 jours).",
+          "reason": "Publication datée du 2026-02-12T08:00:00Z (316 jours : plus de 90 jours).",
           "evidence": "2026-02-12T08:00:00Z"
         },
         "source": {
@@ -14474,6 +14916,61 @@
       "corroboratingSources": [],
       "analysisMethod": "rules",
       "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée. La page renvoyait une description générique de l’agrégateur, non le résumé de l’article.",
+      "analysisVersion": 4,
+      "aiStatus": "not_configured"
+    },
+    {
+      "id": "c38148a0e2a5616134ecebab590ae0b2a7334153baca0f118471f501847725b5",
+      "title": "Quelle voiture électrique choisir au meilleur prix en 2024 ? - Mobilité Verte",
+      "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
+      "author": "",
+      "authorExpertise": "",
+      "publishedAt": "2024-07-19T07:00:00Z",
+      "consultedAt": "2026-12-26T07:50:13Z",
+      "source": "Mobilité Verte",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95emNTcU05RVVEWjc2eE11Y0M1UEpueHBTbktHYy1CXzdtWUZlYlJkeFQwakZXMzRNX0V2VHV6ZlNiZW9RVktScDRpeGJiWUgzYXh3d1BtWGpucVR1Z0lDOWU3Yw?oc=5",
+      "category": "technologique",
+      "competitors": [],
+      "potentialImpact": "Signal à comparer aux besoins de diagnostic, d’équipement et de digitalisation des centres ; effet opérationnel pour Norauto non établi par ce seul article.",
+      "opportunities": [],
+      "threats": [],
+      "assessment": {
+        "author": {
+          "score": 0.5,
+          "reason": "Aucun auteur identifiable dans le flux ou les métadonnées accessibles ; note prudente de 0,5/2 selon le barème.",
+          "evidence": ""
+        },
+        "date": {
+          "score": 0.5,
+          "reason": "Publication datée du 2024-07-19T07:00:00Z (890 jours : plus de 90 jours).",
+          "evidence": "2024-07-19T07:00:00Z"
+        },
+        "source": {
+          "score": 0.5,
+          "reason": "Mobilité Verte est identifiable dans le flux, mais sa réputation et son indépendance ne figurent pas dans le référentiel.",
+          "evidence": "Mobilité Verte"
+        },
+        "proposition": {
+          "score": 0.5,
+          "reason": "Le texte intégral n’est pas accessible et le résumé RSS est trop court pour contrôler les faits, chiffres ou arguments.",
+          "evidence": "Résumé RSS incomplet"
+        },
+        "intention": {
+          "score": 0.5,
+          "reason": "L’objectif éditorial et les éventuels conflits d’intérêts ne peuvent pas être établis à partir des éléments accessibles.",
+          "evidence": "Intention non déterminée"
+        }
+      },
+      "score": 2.5,
+      "verificationStatus": "analyzed",
+      "archived": true,
+      "contentAccess": "inaccessible",
+      "contentLength": 11,
+      "contentError": "Aucun texte principal exploitable trouvé dans la page.",
+      "summaryQuality": "résumé indisponible",
+      "corroboratingSources": [],
+      "analysisMethod": "rules",
+      "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée.",
       "analysisVersion": 4,
       "aiStatus": "not_configured"
     },
