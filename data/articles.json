@@ -1,5 +1,5 @@
 {
-  "lastSuccessfulRefresh": "2026-12-27T07:49:43Z",
+  "lastSuccessfulRefresh": "2026-12-28T07:14:58Z",
   "items": [
     {
       "id": "a616458805187c0c500ea7fe72368b57cc744a823665f918e764a35ff879bafb",
@@ -1393,7 +1393,7 @@
       "author": "",
       "authorExpertise": "",
       "publishedAt": "2026-12-07T08:00:00Z",
-      "consultedAt": "2026-12-27T07:49:43Z",
+      "consultedAt": "2026-12-28T07:14:58Z",
       "source": "Fortune Business Insights",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX3NMVG5IVUNyanFjUjZRVFhPWi1mOUNkRUNRcS1jUjVULS1MaHFhM0wwYV90T1NPY2RNX25aRW14cVJGSmdpMXVxOWUxaFd3WER3VlZrbUdPa0pLLWQ5MTFWVHNSNGg2ejdwMWRyZGhZRVJxX2UzUTlCQ3FYN1RmRE5udWxLdmZEWENzbXF5UnIzUEIt?oc=5",
       "category": "technologique",
@@ -1409,7 +1409,7 @@
         },
         "date": {
           "score": 1.5,
-          "reason": "Publication datée du 2026-12-07T08:00:00Z (19 jours : 7 à 30 jours).",
+          "reason": "Publication datée du 2026-12-07T08:00:00Z (20 jours : 7 à 30 jours).",
           "evidence": "2026-12-07T08:00:00Z"
         },
         "source": {
@@ -3116,6 +3116,61 @@
         }
       },
       "score": 4.0,
+      "verificationStatus": "analyzed",
+      "archived": false,
+      "contentAccess": "inaccessible",
+      "contentLength": 11,
+      "contentError": "Aucun texte principal exploitable trouvé dans la page.",
+      "summaryQuality": "résumé indisponible",
+      "corroboratingSources": [],
+      "analysisMethod": "rules",
+      "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée.",
+      "analysisVersion": 4,
+      "aiStatus": "not_configured"
+    },
+    {
+      "id": "afb95326378c041f5589d80f29b03145a6b23626dba0f1ef0de5548752cc0597",
+      "title": "King Jouet, Vival, Norauto… Ces franchises qui prospèrent près de chez vous - Le Progrès",
+      "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
+      "author": "",
+      "authorExpertise": "",
+      "publishedAt": "2026-11-23T10:20:01Z",
+      "consultedAt": "2026-12-28T07:14:58Z",
+      "source": "Le Progrès",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNN0h0V1R4clZGY3VIRVNGRzU1UEg3bjZCZzNrREhuR0tmNXctU2tDdFFsNGtQVlNsRmx2aWpOckd0QzZwSUVONmhtS1AtYWFJOG5vdVl1V2dzUHZZb0xxdmpuLUExb00yWDdUd0VaYVQ4TGE1SkktZURJY184ZkVzU0ZFcVNTTTZWT2FkcW11V29oeFRHSFBqbWFjS2syQ1lnaHRscmhOeE15VnhZbE0xaEtZVVk4ZG5NcC1ZNWgzSWgyMEtFUzdhR0RoN1g4bEU0QVE?oc=5",
+      "category": "concurrentielle",
+      "competitors": [],
+      "potentialImpact": "Signal à comparer aux prix, services et choix de réseau de Norauto ; avantage concurrentiel non démontré par ce seul article.",
+      "opportunities": [],
+      "threats": [],
+      "assessment": {
+        "author": {
+          "score": 0.5,
+          "reason": "Aucun auteur identifiable dans le flux ou les métadonnées accessibles ; note prudente de 0,5/2 selon le barème.",
+          "evidence": ""
+        },
+        "date": {
+          "score": 1.0,
+          "reason": "Publication datée du 2026-11-23T10:20:01Z (34 jours : 31 à 90 jours).",
+          "evidence": "2026-11-23T10:20:01Z"
+        },
+        "source": {
+          "score": 0.5,
+          "reason": "Le Progrès est identifiable dans le flux, mais sa réputation et son indépendance ne figurent pas dans le référentiel.",
+          "evidence": "Le Progrès"
+        },
+        "proposition": {
+          "score": 0.5,
+          "reason": "Le texte intégral n’est pas accessible et le résumé RSS est trop court pour contrôler les faits, chiffres ou arguments.",
+          "evidence": "Résumé RSS incomplet"
+        },
+        "intention": {
+          "score": 0.5,
+          "reason": "L’objectif éditorial et les éventuels conflits d’intérêts ne peuvent pas être établis à partir des éléments accessibles.",
+          "evidence": "Intention non déterminée"
+        }
+      },
+      "score": 3.0,
       "verificationStatus": "analyzed",
       "archived": false,
       "contentAccess": "inaccessible",
@@ -7880,7 +7935,7 @@
       },
       "score": 3.0,
       "verificationStatus": "analyzed",
-      "archived": false,
+      "archived": true,
       "contentAccess": "inaccessible",
       "contentLength": 11,
       "contentError": "La page accessible ne contient pas le texte exploitable de la publication.",
@@ -12869,7 +12924,7 @@
       "author": "",
       "authorExpertise": "",
       "publishedAt": "2026-02-12T08:00:00Z",
-      "consultedAt": "2026-12-27T07:49:43Z",
+      "consultedAt": "2026-12-28T07:14:58Z",
       "source": "TF1 Info",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaTZTZ1FpRmtCdUFIZGhIOEM0b2V0TFBtUU9wNGtnN3JoMzFCVDBncTNETFF6eGZvdlJFZUw5NkNLbGRtZUhlcDhFenYxRFZpMUE1OERheXpScTQtY3dkeExtamJjaFMyU2Q2NXFnaHpkLVJFLWNpZlpIajQxS045R19nb1V1WVRaam1WcTRaUnh2UFN0cEQ2ZXNXbGdVS09BNmJXcGNpUzJfZ2trVHY2RDI1Z3BmRnM5U1o4ZF9RdmJsM2wtNG1nbGdja2Frd0cxV21mTEl1VUk1ejJrYVFN?oc=5",
       "category": "technologique",
@@ -12885,7 +12940,7 @@
         },
         "date": {
           "score": 0.5,
-          "reason": "Publication datée du 2026-02-12T08:00:00Z (317 jours : plus de 90 jours).",
+          "reason": "Publication datée du 2026-02-12T08:00:00Z (318 jours : plus de 90 jours).",
           "evidence": "2026-02-12T08:00:00Z"
         },
         "source": {
@@ -15855,6 +15910,61 @@
       "corroboratingSources": [],
       "analysisMethod": "rules",
       "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée. La page renvoyait une description générique de l’agrégateur, non le résumé de l’article.",
+      "analysisVersion": 4,
+      "aiStatus": "not_configured"
+    },
+    {
+      "id": "0554ba2c4cfa493b14619da5b5a00cabc0be3403e012cbd6ffa50c5f469bef05",
+      "title": "Groupement automobile : Point S reprend 9 centres Pneu à bas prix - Franchise Magazine",
+      "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
+      "author": "",
+      "authorExpertise": "",
+      "publishedAt": "2020-06-15T07:00:00Z",
+      "consultedAt": "2026-12-28T07:14:58Z",
+      "source": "Franchise Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTHh0aVFJOTVVS1A5VDdvQ29YelpaalpYZ0N5emtJeE5Rb3o3MEhjX1AxeEdueU42SHRKNVVnX1hvdDVXamVGZjhiUkJHQnFXVFVuUkpqUC12MExINGJGU0NUZlpoSVJUeUhkTGVsOXpmWFJvTU5nUmdrekRsYkFORm9YbkZKSGJsRXQtaTh6ampjaDFnQjNxUy1XM0VCcXotSXZJSGlYeWxvSWs?oc=5",
+      "category": "commerciale",
+      "competitors": [],
+      "potentialImpact": "Signal de marché ou de consommation à rapprocher des offres et comportements clients de Norauto ; causalité non démontrée.",
+      "opportunities": [],
+      "threats": [],
+      "assessment": {
+        "author": {
+          "score": 0.5,
+          "reason": "Aucun auteur identifiable dans le flux ou les métadonnées accessibles ; note prudente de 0,5/2 selon le barème.",
+          "evidence": ""
+        },
+        "date": {
+          "score": 0.5,
+          "reason": "Publication datée du 2020-06-15T07:00:00Z (2387 jours : plus de 90 jours).",
+          "evidence": "2020-06-15T07:00:00Z"
+        },
+        "source": {
+          "score": 0.5,
+          "reason": "Franchise Magazine est identifiable dans le flux, mais sa réputation et son indépendance ne figurent pas dans le référentiel.",
+          "evidence": "Franchise Magazine"
+        },
+        "proposition": {
+          "score": 0.5,
+          "reason": "Le texte intégral n’est pas accessible et le résumé RSS est trop court pour contrôler les faits, chiffres ou arguments.",
+          "evidence": "Résumé RSS incomplet"
+        },
+        "intention": {
+          "score": 0.5,
+          "reason": "L’objectif éditorial et les éventuels conflits d’intérêts ne peuvent pas être établis à partir des éléments accessibles.",
+          "evidence": "Intention non déterminée"
+        }
+      },
+      "score": 2.5,
+      "verificationStatus": "analyzed",
+      "archived": true,
+      "contentAccess": "inaccessible",
+      "contentLength": 11,
+      "contentError": "Aucun texte principal exploitable trouvé dans la page.",
+      "summaryQuality": "résumé indisponible",
+      "corroboratingSources": [],
+      "analysisMethod": "rules",
+      "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée.",
       "analysisVersion": 4,
       "aiStatus": "not_configured"
     },
