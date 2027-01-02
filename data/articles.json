@@ -1,5 +1,5 @@
 {
-  "lastSuccessfulRefresh": "2027-01-01T07:00:32Z",
+  "lastSuccessfulRefresh": "2027-01-02T07:49:17Z",
   "items": [
     {
       "id": "4333098177bcc1bed4f08925e43f41c649b446aecf77a3d460da4debb70098cc",
@@ -1106,6 +1106,61 @@
       "aiStatus": "not_configured"
     },
     {
+      "id": "7aad8ff23bf34e7ba71e67cdd73b010359021a256d991ce2f46c84fb42815815",
+      "title": "En quête d'un « avenir compréhensible », OpenAI prend ses distances avec l'« auto-amélioration récursive » de l'IA et s'interroge sur l'avenir des chercheurs - Numerama",
+      "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
+      "author": "",
+      "authorExpertise": "",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "consultedAt": "2027-01-02T07:49:17Z",
+      "source": "Numerama",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOT016ZVBHalo0ZHlMSWFLYmJSQl9jYzRHanlZQzl1Ylg0U0dubEtNUjBKMVZHcENNTXlYbUtjRnR1d195c252M3ZVZTFwX2Z5UFg5N3ZKaWc4N29TMHpkOV9rTWVrNEV0QTNHNXdUTHlwb0dvVHk5SUdNdHl4dXBUTHcybDBnN1F0UTFHQ1dYaWQtRVJqUjVUSHcyaHNVVzB2Y3NRYUxEMDk3VGRRakZscFJ6aDZMUkVWZGVhRE9GOWJNUURfM243NHlIYUpZRkQ2MEY2ZnV5MFZRX1lCWXJVMzBzUXVybEI0MncwVUNHQnFDalk2YkJqdS1udDh1WWdfV2RzaWpFNnNnVDRJdjlENVhVYi1XQQ?oc=5",
+      "category": "technologique",
+      "competitors": [],
+      "potentialImpact": "Signal à comparer aux besoins de diagnostic, d’équipement et de digitalisation des centres ; effet opérationnel pour Norauto non établi par ce seul article.",
+      "opportunities": [],
+      "threats": [],
+      "assessment": {
+        "author": {
+          "score": 0.5,
+          "reason": "Aucun auteur identifiable dans le flux ou les métadonnées accessibles ; note prudente de 0,5/2 selon le barème.",
+          "evidence": ""
+        },
+        "date": {
+          "score": 1.5,
+          "reason": "Publication datée du 2026-12-15T08:00:00Z (17 jours : 7 à 30 jours).",
+          "evidence": "2026-12-15T08:00:00Z"
+        },
+        "source": {
+          "score": 1.5,
+          "reason": "Numerama est un média professionnel/spécialisé répertorié. L’article et ses éventuels intérêts restent à examiner.",
+          "evidence": "Numerama"
+        },
+        "proposition": {
+          "score": 0.5,
+          "reason": "Le texte intégral n’est pas accessible et le résumé RSS est trop court pour contrôler les faits, chiffres ou arguments.",
+          "evidence": "Résumé RSS incomplet"
+        },
+        "intention": {
+          "score": 0.5,
+          "reason": "L’objectif éditorial et les éventuels conflits d’intérêts ne peuvent pas être établis à partir des éléments accessibles.",
+          "evidence": "Intention non déterminée"
+        }
+      },
+      "score": 4.5,
+      "verificationStatus": "analyzed",
+      "archived": false,
+      "contentAccess": "inaccessible",
+      "contentLength": 11,
+      "contentError": "Aucun texte principal exploitable trouvé dans la page.",
+      "summaryQuality": "résumé indisponible",
+      "corroboratingSources": [],
+      "analysisMethod": "rules",
+      "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée.",
+      "analysisVersion": 4,
+      "aiStatus": "not_configured"
+    },
+    {
       "id": "21cf5401531214cdb4ab84ac2ddbba29c334f45f3df981c6e7cfd287262fb4a6",
       "title": "GlassGlass mise sur l’IA pour réparer davantage de pare-brise - Auto Infos",
       "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original n’a pas pu être récupéré ; consulter le lien source.",
@@ -1157,6 +1212,61 @@
       "corroboratingSources": [],
       "analysisMethod": "rules",
       "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée. La page renvoyait une description générique de l’agrégateur, non le résumé de l’article.",
+      "analysisVersion": 4,
+      "aiStatus": "not_configured"
+    },
+    {
+      "id": "4feee0c0ea4584f63faa5040370b461b7c6b9607f4d29e1819e0e652d9b6a0ad",
+      "title": "Taille, part et analyse mondiale du marché des véhicules électriques, 2034 - Fortune Business Insights",
+      "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
+      "author": "",
+      "authorExpertise": "",
+      "publishedAt": "2026-12-14T08:00:00Z",
+      "consultedAt": "2027-01-02T07:49:17Z",
+      "source": "Fortune Business Insights",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX3NMVG5IVUNyanFjUjZRVFhPWi1mOUNkRUNRcS1jUjVULS1MaHFhM0wwYV90T1NPY2RNX25aRW14cVJGSmdpMXVxOWUxaFd3WER3VlZrbUdPa0pLLWQ5MTFWVHNSNGg2ejdwMWRyZGhZRVJxX2UzUTlCQ3FYN1RmRE5udWxLdmZEWENzbXF5UnIzUEIt?oc=5",
+      "category": "technologique",
+      "competitors": [],
+      "potentialImpact": "Signal à comparer aux besoins de diagnostic, d’équipement et de digitalisation des centres ; effet opérationnel pour Norauto non établi par ce seul article.",
+      "opportunities": [],
+      "threats": [],
+      "assessment": {
+        "author": {
+          "score": 0.5,
+          "reason": "Aucun auteur identifiable dans le flux ou les métadonnées accessibles ; note prudente de 0,5/2 selon le barème.",
+          "evidence": ""
+        },
+        "date": {
+          "score": 1.5,
+          "reason": "Publication datée du 2026-12-14T08:00:00Z (18 jours : 7 à 30 jours).",
+          "evidence": "2026-12-14T08:00:00Z"
+        },
+        "source": {
+          "score": 0.5,
+          "reason": "Fortune Business Insights est identifiable dans le flux, mais sa réputation et son indépendance ne figurent pas dans le référentiel.",
+          "evidence": "Fortune Business Insights"
+        },
+        "proposition": {
+          "score": 0.5,
+          "reason": "Le texte intégral n’est pas accessible et le résumé RSS est trop court pour contrôler les faits, chiffres ou arguments.",
+          "evidence": "Résumé RSS incomplet"
+        },
+        "intention": {
+          "score": 0.5,
+          "reason": "L’objectif éditorial et les éventuels conflits d’intérêts ne peuvent pas être établis à partir des éléments accessibles.",
+          "evidence": "Intention non déterminée"
+        }
+      },
+      "score": 3.5,
+      "verificationStatus": "analyzed",
+      "archived": false,
+      "contentAccess": "inaccessible",
+      "contentLength": 11,
+      "contentError": "Aucun texte principal exploitable trouvé dans la page.",
+      "summaryQuality": "résumé indisponible",
+      "corroboratingSources": [],
+      "analysisMethod": "rules",
+      "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée.",
       "analysisVersion": 4,
       "aiStatus": "not_configured"
     },
@@ -1764,61 +1874,6 @@
       "contentAccess": "inaccessible",
       "contentLength": 0,
       "contentError": "HTTP Error 429: Too Many Requests",
-      "summaryQuality": "résumé indisponible",
-      "corroboratingSources": [],
-      "analysisMethod": "rules",
-      "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée.",
-      "analysisVersion": 4,
-      "aiStatus": "not_configured"
-    },
-    {
-      "id": "4feee0c0ea4584f63faa5040370b461b7c6b9607f4d29e1819e0e652d9b6a0ad",
-      "title": "Taille, part et analyse mondiale du marché des véhicules électriques, 2034 - Fortune Business Insights",
-      "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
-      "author": "",
-      "authorExpertise": "",
-      "publishedAt": "2026-12-07T08:00:00Z",
-      "consultedAt": "2027-01-01T07:00:32Z",
-      "source": "Fortune Business Insights",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX3NMVG5IVUNyanFjUjZRVFhPWi1mOUNkRUNRcS1jUjVULS1MaHFhM0wwYV90T1NPY2RNX25aRW14cVJGSmdpMXVxOWUxaFd3WER3VlZrbUdPa0pLLWQ5MTFWVHNSNGg2ejdwMWRyZGhZRVJxX2UzUTlCQ3FYN1RmRE5udWxLdmZEWENzbXF5UnIzUEIt?oc=5",
-      "category": "technologique",
-      "competitors": [],
-      "potentialImpact": "Signal à comparer aux besoins de diagnostic, d’équipement et de digitalisation des centres ; effet opérationnel pour Norauto non établi par ce seul article.",
-      "opportunities": [],
-      "threats": [],
-      "assessment": {
-        "author": {
-          "score": 0.5,
-          "reason": "Aucun auteur identifiable dans le flux ou les métadonnées accessibles ; note prudente de 0,5/2 selon le barème.",
-          "evidence": ""
-        },
-        "date": {
-          "score": 1.5,
-          "reason": "Publication datée du 2026-12-07T08:00:00Z (24 jours : 7 à 30 jours).",
-          "evidence": "2026-12-07T08:00:00Z"
-        },
-        "source": {
-          "score": 0.5,
-          "reason": "Fortune Business Insights est identifiable dans le flux, mais sa réputation et son indépendance ne figurent pas dans le référentiel.",
-          "evidence": "Fortune Business Insights"
-        },
-        "proposition": {
-          "score": 0.5,
-          "reason": "Le texte intégral n’est pas accessible et le résumé RSS est trop court pour contrôler les faits, chiffres ou arguments.",
-          "evidence": "Résumé RSS incomplet"
-        },
-        "intention": {
-          "score": 0.5,
-          "reason": "L’objectif éditorial et les éventuels conflits d’intérêts ne peuvent pas être établis à partir des éléments accessibles.",
-          "evidence": "Intention non déterminée"
-        }
-      },
-      "score": 3.5,
-      "verificationStatus": "analyzed",
-      "archived": false,
-      "contentAccess": "inaccessible",
-      "contentLength": 11,
-      "contentError": "Aucun texte principal exploitable trouvé dans la page.",
       "summaryQuality": "résumé indisponible",
       "corroboratingSources": [],
       "analysisMethod": "rules",
@@ -6953,7 +7008,7 @@
       "author": "",
       "authorExpertise": "",
       "publishedAt": "2026-10-15T07:00:00Z",
-      "consultedAt": "2027-01-01T07:00:32Z",
+      "consultedAt": "2027-01-02T07:49:17Z",
       "source": "La République du Centre",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZ2MxMXZRYmRyTGRUa2xxcGdMWUF1S3VoSE0tdmUyc0dwYkpScEdJT21BR0pFSk15VW54enNwaXJyLVJpZUFSek9fdWh1ajFaV1ZGU1pOdlVOX2lXSjBSMUNpLUJfb3A4RDlrcXF6NjI0UTJkWVdmTUhGNmg3U3dvSTMxQ0tqSVY5OHlJMjg5U0JCV1BNSzdkQ09LT240b0o0dDVrX3BCRnB3NVF1UzM1Qk1UUVJwQXl3MFVoZFdoOFJFdmk5T2g1d2pNRy1wZXJGTGtpMDgzZ2YwZVZ1QWZrYlVfa1BSMGJLaC1USGRubktzcFdCbG8xblhScw?oc=5",
       "category": "technologique",
@@ -6969,7 +7024,7 @@
         },
         "date": {
           "score": 1.0,
-          "reason": "Publication datée du 2026-10-15T07:00:00Z (78 jours : 31 à 90 jours).",
+          "reason": "Publication datée du 2026-10-15T07:00:00Z (79 jours : 31 à 90 jours).",
           "evidence": "2026-10-15T07:00:00Z"
         },
         "source": {
@@ -13584,7 +13639,7 @@
       "author": "",
       "authorExpertise": "",
       "publishedAt": "2026-02-12T08:00:00Z",
-      "consultedAt": "2027-01-01T07:00:32Z",
+      "consultedAt": "2027-01-02T07:49:17Z",
       "source": "TF1 Info",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaTZTZ1FpRmtCdUFIZGhIOEM0b2V0TFBtUU9wNGtnN3JoMzFCVDBncTNETFF6eGZvdlJFZUw5NkNLbGRtZUhlcDhFenYxRFZpMUE1OERheXpScTQtY3dkeExtamJjaFMyU2Q2NXFnaHpkLVJFLWNpZlpIajQxS045R19nb1V1WVRaam1WcTRaUnh2UFN0cEQ2ZXNXbGdVS09BNmJXcGNpUzJfZ2trVHY2RDI1Z3BmRnM5U1o4ZF9RdmJsM2wtNG1nbGdja2Frd0cxV21mTEl1VUk1ejJrYVFN?oc=5",
       "category": "technologique",
@@ -13600,7 +13655,7 @@
         },
         "date": {
           "score": 0.5,
-          "reason": "Publication datée du 2026-02-12T08:00:00Z (322 jours : plus de 90 jours).",
+          "reason": "Publication datée du 2026-02-12T08:00:00Z (323 jours : plus de 90 jours).",
           "evidence": "2026-02-12T08:00:00Z"
         },
         "source": {
@@ -14749,6 +14804,61 @@
       "corroboratingSources": [],
       "analysisMethod": "rules",
       "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée. La page renvoyait une description générique de l’agrégateur, non le résumé de l’article.",
+      "analysisVersion": 4,
+      "aiStatus": "not_configured"
+    },
+    {
+      "id": "3e577257925b4ef314b4e2a7d827ec4dc352ae90640c7e1fe7edb5e0e9d9ee07",
+      "title": "Renault Clio GPL - Voitures GPL : prix, performances, autonomie, consommation - Gaz-Mobilite.fr",
+      "summary": "Le flux RSS ne fournit pas de résumé distinct. Le texte original est inaccessible ; consulter le lien source.",
+      "author": "",
+      "authorExpertise": "",
+      "publishedAt": "2025-07-06T14:08:09Z",
+      "consultedAt": "2027-01-02T07:49:17Z",
+      "source": "Gaz-Mobilite.fr",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRlpKdkpSTmEycjBEdnNoNEJ5Zy1QeWxMV1VjY3VkelFPeTZ6cHBwWDkxbng2OVdTSkFZYkhQS1NoZzNVUXcyY2dHeGswcThHc0Q3cnltXzA0VnRBZmlKZnlBWEFzeUdKT3VuT3VCRWdPcU5ldGN0SDhPRGU0eWIzbVZuMHhMRkE?oc=5",
+      "category": "commerciale",
+      "competitors": [],
+      "potentialImpact": "Signal de marché ou de consommation à rapprocher des offres et comportements clients de Norauto ; causalité non démontrée.",
+      "opportunities": [],
+      "threats": [],
+      "assessment": {
+        "author": {
+          "score": 0.5,
+          "reason": "Aucun auteur identifiable dans le flux ou les métadonnées accessibles ; note prudente de 0,5/2 selon le barème.",
+          "evidence": ""
+        },
+        "date": {
+          "score": 0.5,
+          "reason": "Publication datée du 2025-07-06T14:08:09Z (544 jours : plus de 90 jours).",
+          "evidence": "2025-07-06T14:08:09Z"
+        },
+        "source": {
+          "score": 0.5,
+          "reason": "Gaz-Mobilite.fr est identifiable dans le flux, mais sa réputation et son indépendance ne figurent pas dans le référentiel.",
+          "evidence": "Gaz-Mobilite.fr"
+        },
+        "proposition": {
+          "score": 0.5,
+          "reason": "Le texte intégral n’est pas accessible et le résumé RSS est trop court pour contrôler les faits, chiffres ou arguments.",
+          "evidence": "Résumé RSS incomplet"
+        },
+        "intention": {
+          "score": 0.5,
+          "reason": "L’objectif éditorial et les éventuels conflits d’intérêts ne peuvent pas être établis à partir des éléments accessibles.",
+          "evidence": "Intention non déterminée"
+        }
+      },
+      "score": 2.5,
+      "verificationStatus": "analyzed",
+      "archived": true,
+      "contentAccess": "inaccessible",
+      "contentLength": 11,
+      "contentError": "Aucun texte principal exploitable trouvé dans la page.",
+      "summaryQuality": "résumé indisponible",
+      "corroboratingSources": [],
+      "analysisMethod": "rules",
+      "analysisNotes": "Notation automatique par indices observables. L’accès au texte, à la compétence de l’auteur, à l’indépendance éditoriale et à l’exactitude des faits peut être incomplet ; les raisons détaillent ces limites. Aucune opportunité ou menace n’est individualisée sans preuve suffisante. Clé AI_API_KEY absente : aucune analyse sémantique externe n’a été exécutée.",
       "analysisVersion": 4,
       "aiStatus": "not_configured"
     },
